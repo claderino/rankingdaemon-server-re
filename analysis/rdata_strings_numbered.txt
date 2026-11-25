@@ -1,0 +1,1644 @@
+﻿    1 0x0005F848  .rdata   W  src\DataReader.cpp
+    2 0x0005F870  .rdata   A  TADBOSLB
+    3 0x0005F940  .rdata   W  src\DataReaderImpl.cpp
+    4 0x0005F9C8  .rdata   W  {%s} %s
+    5 0x0005F9E0  .rdata   W  TRACE
+    6 0x0005F9F0  .rdata   W  DEBUG
+    7 0x0005FA00  .rdata   W  ERROR
+    8 0x0005FAE0  .rdata   W  alias
+    9 0x0005FAF8  .rdata   W  version
+   10 0x0005FB08  .rdata   W  type
+   11 0x0005FB18  .rdata   W  &quot;
+   12 0x0005FB28  .rdata   W  &apos;
+   13 0x0005FB38  .rdata   W  &amp;
+   14 0x0005FB48  .rdata   W  &gt;
+   15 0x0005FB58  .rdata   W  &lt;
+   16 0x0005FDF0  .rdata   W  src\ElReaderImpl.cpp
+   17 0x0005FE30  .rdata   W  e:\dailybuild01\platformbinary-garena-0.0.210\depot\branch\210grn\program\library\datareader\src\StlMemory.h
+   18 0x0005FF10  .rdata   A  string too long
+   19 0x0005FF20  .rdata   A  invalid string position
+   20 0x0005FF36  .rdata   W  n%s:%s
+   21 0x0005FF48  .rdata   W  null
+   22 0x0005FF58  .rdata   W  case
+   23 0x0005FF68  .rdata   W  event
+   24 0x0005FF78  .rdata   W  IconTexture
+   25 0x0005FF90  .rdata   W  YMDhms
+   26 0x000600B8  .rdata   W  src\AliasImpl.cpp
+   27 0x000600E0  .rdata   W  e:\dailybuild01\platformbinary-garena-0.0.210\depot\branch\210grn\program\library\datareader\src\DefMemory.h
+   28 0x000603C8  .rdata   W  not-acquire
+   29 0x000603E0  .rdata   W  complete
+   30 0x000603F8  .rdata   W  destination
+   31 0x00060410  .rdata   W  transit
+   32 0x00060420  .rdata   W  next-quest
+   33 0x00060438  .rdata   W  optional-reward
+   34 0x00060458  .rdata   W  fixed-reward
+   35 0x00060478  .rdata   W  basic-reward
+   36 0x00060498  .rdata   W  giveup-loss
+   37 0x000604B0  .rdata   W  completion-loss
+   38 0x000604D0  .rdata   W  tutorial-case
+   39 0x000604F0  .rdata   W  acquisition-reward
+   40 0x00060518  .rdata   W  acquisition-loss
+   41 0x00060540  .rdata   W  reaction-set
+   42 0x00060560  .rdata   W  filter-set
+   43 0x00060578  .rdata   W  completion
+   44 0x00060590  .rdata   W  mission-step-fail
+   45 0x000605B8  .rdata   W  mission-step-success
+   46 0x000605E8  .rdata   W  mission
+   47 0x000605F8  .rdata   W  mission-step
+   48 0x00060618  .rdata   W  acquisition
+   49 0x00060630  .rdata   W  src\QuestTableImpl.cpp
+   50 0x00060710  .rdata   W  step
+   51 0x00060720  .rdata   W  mission-step-id
+   52 0x00060768  .rdata   W  src\BinaryDataFile.cpp
+   53 0x000607D8  .rdata   W  src\AssociativeTable.cpp
+   54 0x000609B8  .rdata   W  src\AutoKeyTable.cpp
+   55 0x00060C80  .rdata   W  == CRASH == [memory], DO NOT USE THIS NEW OPERATOR
+   56 0x00060CF0  .rdata   W  E:\DailyBuild01\RankingDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\Memory.h
+   57 0x00060DD0  .rdata   W  == CRASH == [ref obj], destructring with not zero reference count, this:0x%p, ref:%d, tag:0x%08x
+   58 0x00060EA0  .rdata   W  E:\DailyBuild01\RankingDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\RefCntObject.h
+   59 0x00060F80  .rdata   A  vector<T> too long
+   60 0x00060FA0  .rdata   W  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\StlMemory.h
+   61 0x000610F0  .rdata   W  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Memory.h
+   62 0x000611D0  .rdata   W  == CRASH == [memory], DO NOT USE THIS DEL OPERATOR
+   63 0x00061240  .rdata   W  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\RefCntObject.h
+   64 0x00061320  .rdata   W  == CRASH == [ref obj], DO NOT USE DELETE on RefCntObject, file:%s, line:%d
+   65 0x000613C0  .rdata   W  == CRASH == [ref obj], cannot add reference count, this:0x%p, ref:%d, tag:0x%08x, file:%s, line:%d
+   66 0x00061490  .rdata   W  == CRASH == [ref obj], cannot remove reference count, this:0x%p, ref:%d, tag:0x%08x, file:%s, line:%d
+   67 0x00061560  .rdata   W  ..\Economy\Shared\ThreadFreePacketPump.cpp
+   68 0x000615C0  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, handler:0x%p
+   69 0x00061670  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, packet:0x%p, handler:0x%p
+   70 0x00061740  .rdata   W  [packet-pump], handle start, %I64u, session:0x%016I64X, command:%d
+   71 0x000617D0  .rdata   W  [packet-pump], handle end, %I64u, session:0x%016I64X, command:%d
+   72 0x00061860  .rdata   W  == CRASH == [packet-pump], 0x%016I64X, invalid parameter, session:0x%p, fpc:0x%p, handler:0x%p
+   73 0x00061920  .rdata   W  [packet-pump], pump packet fail; init pump fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   74 0x000619F0  .rdata   W  [packet-pump], post, %I64u
+   75 0x00061A30  .rdata   W  [packet-pump], post packet pump fail; switch to dedicated thread handing, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   76 0x00061B30  .rdata   W  [packet-pump], concatenate fragment packet fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   77 0x00061C00  .rdata   W  [packet-pump], fragment packet concatenater copy fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   78 0x00061CE0  .rdata   W  [packet-pump], pump fragment packet fail; init pump fail, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   79 0x00061DC0  .rdata   W  [packet-pump], post fragment packet pump fail; switch to dedicated thread handing, event-id:%u, iocp:%I64u, session:0x%016I64X, cmd:%d
+   80 0x00061ED0  .rdata   W  == CRASH == [packet-pump], invalid parameter, event-id:%u, iocp:%I64u, session:0x%p, packet:0x%p, cmd:%d, offset:%d, PH:0x%p, fragmentPH:0x%p
+   81 0x000620A0  .rdata   W  == CRASH == ASSERT CRASH
+   82 0x000620E0  .rdata   W  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+   83 0x000621C0  .rdata   A  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\PacketUtil.h
+   84 0x00062230  .rdata   W  ..\Packet\FragmentPacket.cpp
+   85 0x00062270  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; command is null
+   86 0x00062300  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; newHeader is null
+   87 0x00062390  .rdata   W  == CRASH == [fragment-packet-splitter], add buffer; prev header is null
+   88 0x00062420  .rdata   W  == CRASH == [fragment-packet-splitter], finalize; command or total size is 0
+   89 0x000624C0  .rdata   W  FragmentPacketConcatenater::Add() failed, END_DATA
+   90 0x00062530  .rdata   W  FragmentPacketConcatenater::Add() failed, Size != total
+   91 0x000625A0  .rdata   W  FragmentPacketConcatenater::Add() failed, Size = 0
+   92 0x00062610  .rdata   W  FragmentPacketConcatenater::Add() failed, MORE_DATA
+   93 0x00062680  .rdata   W  FragmentPacketConcatenater::Add() failed, add failed
+   94 0x000626F0  .rdata   W  FragmentPacketConcatenater::Add() failed, FIRST
+   95 0x00062750  .rdata   W  FragmentPacketConcatenater::Add() failed, total < 0
+   96 0x000627B8  .rdata   A  ..\Packet\FragmentPacket.cpp
+   97 0x000627E0  .rdata   W  == CRASH == [network], FragmentPacketConcatenater Clone() failed
+   98 0x00062900  .rdata   W  accumulate season interim score job timer
+   99 0x000629E1  .rdata   A   iciNWq
+  100 0x00062A3B  .rdata   A  x`\`U
+  101 0x00062AF2  .rdata   A  Qjh/T
+  102 0x00062B8A  .rdata   A  \^c$j
+  103 0x00062DB1  .rdata   A  pzKD)
+  104 0x00062DD7  .rdata   A  ilRdV
+  105 0x00062EE3  .rdata   A  U$qk.
+  106 0x0006303E  .rdata   A  Ze2Zh@
+  107 0x0006313D  .rdata   A  ;"lY7
+  108 0x0006318A  .rdata   A  _g@Cg
+  109 0x0006325C  .rdata   A  B*k@5
+  110 0x00063282  .rdata   A  n:2C[
+  111 0x0006330F  .rdata   A  A4x{%`
+  112 0x00063394  .rdata   A  7,gm;
+  113 0x000633D1  .rdata   A  .97yY
+  114 0x000633E2  .rdata   A  Bh;+j
+  115 0x00063439  .rdata   A  {x`M`
+  116 0x00063469  .rdata   A  BFUa.X
+  117 0x000634A1  .rdata   A  YnFpW
+  118 0x000634CA  .rdata   A  -f3F2
+  119 0x000636C5  .rdata   A  W;()f
+  120 0x000636D2  .rdata   A  _xU`u
+  121 0x0006396B  .rdata   A  w``u N
+  122 0x0006911D  .rdata   A  \Q+^y
+  123 0x00069222  .rdata   A  sml3K
+  124 0x00069960  .rdata   W  AccumulateSeasonInterimScoreJobTimer::HandleEvent
+  125 0x000699D0  .rdata   W  [%s], %s; failed to accumulate season interim score, dbRetValue:%d, taskBastTime:0x%I64X
+  126 0x00069A90  .rdata   W  AccumulateSeasonInterimScoreJobTimer.cpp
+  127 0x00069AF0  .rdata   W  [%s], %s; currentTaskBaseTime:%04d-%02d-%02d %02d:%02d:%02d, duration:%d, interval:%d, ncextTaskBaseTime:%04d-%02d-%02d %02d:%02d:%02d
+  128 0x00069C08  .rdata   W  [datareader], %s
+  129 0x00069C30  .rdata   W  DataManager.cpp
+  130 0x00069C50  .rdata   W  [datamanager], InitInstance, datareader version invalid, loaded:%s, required:%s
+  131 0x00069CF0  .rdata   W  [datamanager], InitInstance, datareader setup failed
+  132 0x00069D60  .rdata   W  [datamanager], InitInstance, datareader creation failed
+  133 0x00069DD0  .rdata   W  [datamanager], InitInstance, aliasmap & elreader creation failed
+  134 0x00069E60  .rdata   W  RankingRewardGroupData*.xml
+  135 0x00069E98  .rdata   W  XmlReader_sv64.dll
+  136 0x00069EC0  .rdata   A  GetInterfaceVersion
+  137 0x00069ED8  .rdata   A  CreateXmlReader
+  138 0x00069EE8  .rdata   A  DestroyXmlReader
+  139 0x00069F00  .rdata   W  failed to load xml reader library., module:%s
+  140 0x00069F60  .rdata   W  failed to initialize xml reader., module:%s
+  141 0x0006A0C0  .rdata   W  game
+  142 0x0006A0D0  .rdata   W  E:\DailyBuild01\RankingDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\Channel.h
+  143 0x0006A1A8  .rdata   W  GameChannel::send
+  144 0x0006A1D0  .rdata   W  [%s], %s; session is null, wid:%d
+  145 0x0006A218  .rdata   W  GameChannel.cpp
+  146 0x0006A238  .rdata   A  hqQqciiqqisq
+  147 0x0006A248  .rdata   W  true
+  148 0x0006A258  .rdata   W  false
+  149 0x0006A270  .rdata   W  [game-channel], SendRetrievePlayerRankingInfoOk, ret:%s, tid:0x%I64X, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, lastAccumulationRequestTime:0x%I64Xranking:%d, rankingPerJob:%d, topRankerName:%s, topRankerId:0x%I64X, topRankerPrimaryScore:0x%I64X, topRankerRanking:%d
+  150 0x0006A4E0  .rdata   A  hqQqcE
+  151 0x0006A4F0  .rdata   W  [game-channel], SendRetrievePlayerRankingInfoFail, ret:%s, tid:0x%I64X, playerType:%d, playerId:0x%I64X, seasonContentsType:%d, failReason:%d
+  152 0x0006A610  .rdata   W  [gamemgr], game session manager initialized, packet-handler-list:%p, cmd-offset:%d
+  153 0x0006A6C0  .rdata   W  [gamemgr], game session manager finalized
+  154 0x0006A720  .rdata   W  [gamemgr], setup game list fail, invalid xmlfile
+  155 0x0006A790  .rdata   W  [gamemgr], setup game list fail, %s missing
+  156 0x0006A7F0  .rdata   W  [gamemgr], setup game list fail, create xmlreader fail
+  157 0x0006A870  .rdata   W  [gamemgr], setup game list fail, xml version mismatch, current-version:%s, load-version:%s
+  158 0x0006A930  .rdata   W  [gamemgr], setup game list fail, init xmlreader fail
+  159 0x0006A9A0  .rdata   W  [gamemgr], setup game list fail, read xml file fail
+  160 0x0006AA08  .rdata   W  service-type
+  161 0x0006AA30  .rdata   W  ip-address
+  162 0x0006AA48  .rdata   W  internal-port
+  163 0x0006AA70  .rdata   W  [gamemgr], setup game list exception, invalid attribute value, line:%d
+  164 0x0006AB00  .rdata   W  [gamemgr], setup game list exception, unknown element '%s', line:%d
+  165 0x0006AB90  .rdata   W  [gamemgr], setup game list with xml complete, xml:%s
+  166 0x0006AC00  .rdata   W  [gamemgr], setup game list fail, null list
+  167 0x0006AC60  .rdata   W  [gamemgr], game serviceType:%d, id:%d's ip/port changed, ip:%s, port:%d
+  168 0x0006ACF0  .rdata   W  [gamemgr], game serviceType:%d, id:%d added, ip:%s, port:%d
+  169 0x0006AD70  .rdata   W  [gamemgr], setup game list complete, game-list-count:%d
+  170 0x0006ADE0  .rdata   W  [daemon-list], load fail; load xml fail
+  171 0x0006AE30  .rdata   W  [gamemgr], game load ok, final-count:%d, xml:%s
+  172 0x0006AE90  .rdata   W  [daemon-list], update fail; load xml fail
+  173 0x0006AEF0  .rdata   W  == CRASH == [gamemgr], create game list xml fail, invalid parameter
+  174 0x0006AF80  .rdata   W  [gamemgr], create game list xml fail, create file fail
+  175 0x0006AFF0  .rdata   W  [gamemgr], create game list xml fail, analyze path fail
+  176 0x0006B060  .rdata   W  [gamemgr], create game list xml fail, not fully qualified file name, xml:%s
+  177 0x0006B100  .rdata   W  [gamemgr], create game list xml fail, make path fail
+  178 0x0006B170  .rdata   W  [gamemgr], create game list xml fail, make directory fail
+  179 0x0006B1F0  .rdata   W  <?xml version='1.0' encoding='UTF-8'?>
+  180 0x0006B248  .rdata   W  <game-list>
+  181 0x0006B270  .rdata   W      <!-- <game service-type='[1:game or 2:arena]' id='[cluster-id or arena-id]' ip-address='[internal-IP]' internal-port='[internal-port]'/> -->
+  182 0x0006B398  .rdata   W  </game-list>
+  183 0x0006B3C0  .rdata   W  [gamemgr], register game fail; null world parameter
+  184 0x0006B430  .rdata   W  [gamemgr], game registered, serviceType:%d, id:%d, ip:%s, port:%d
+  185 0x0006B4C0  .rdata   W  [gamemgr], register game fail; already exists, req-serviceType:%d, req-id:%d, req-ip:%s, req-port:%d
+  186 0x0006B590  .rdata   W  [gamemgr], replace game fail; null parameter
+  187 0x0006B5F0  .rdata   W  [game], 0x%.16I64X, %I64d, accept
+  188 0x0006B640  .rdata   W  == CRASH == [game], 0x%.16I64X, %I64d, connect, invalid call
+  189 0x0006B6C0  .rdata   W  [game], 0x%.16I64X, %I64d, close
+  190 0x0006B710  .rdata   W  [game], 0x%.16I64X, %I64d, close without channel
+  191 0x0006B778  .rdata   W  GameChannelMgr::PacketHandler
+  192 0x0006B7C0  .rdata   W  == CRASH == [%s], %s; handle packet failed; invalid parameter
+  193 0x0006B840  .rdata   W  [%s], %s; invalid packet; command is null, cmd:0x%p, sessionId:0x%I64X, portId:%u, sessionIndex:%u
+  194 0x0006B910  .rdata   W  [game], 0x%.16I64X, %I64d, handle fail, no such cmd, cmd:%d
+  195 0x0006B990  .rdata   W  [game], 0x%.16I64X, %I64d, handle start, cmd:%d
+  196 0x0006B9F0  .rdata   W  [game], 0x%.16I64X, %I64d, handle end, cmd:%d
+  197 0x0006BA50  .rdata   W  [game], 0x%.16I64X, %I64d, invalid packet command of not authorized session, command:%d, portId:%u, sessionIndex:%u
+  198 0x0006BB38  .rdata   A  invalid map/set<T> iterator
+  199 0x0006BB58  .rdata   A  map/set<T> too long
+  200 0x0006BC30  .rdata   W  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Lock.h
+  201 0x0006BD00  .rdata   A  e:\dailybuild01\rankingdaemon-garena-0.0.210\depot\branch\210grn\program\server\bloodlib\include\Lock.h
+  202 0x0006BD66  .rdata   W  hHandleRankingGame_HelloReq
+  203 0x0006BDA0  .rdata   W  [%s], %s; already authed session, session:0x%.16I64X
+  204 0x0006BE10  .rdata   W  GamePacketHandler.cpp
+  205 0x0006BE3E  .rdata   W  h[%s], %s; failed to decompose packet
+  206 0x0006BE90  .rdata   W  [%s], %s; invalid packet version, cluster-id:%d, ranking-game-packet-version:%d, client version:%d
+  207 0x0006BF60  .rdata   W  [%s], %s; service not available, ranking-game-packet-version:%d, cluster-id:%d
+  208 0x0006C000  .rdata   W  [%s], %s; decomposed packet, ranking-game-packet-version:%d, cluster-id:%d
+  209 0x0006C0A0  .rdata   W  [%s], %s; register game fail, not capable world, cluster-id:%d
+  210 0x0006C120  .rdata   W  [%s], %s; register game fail, ip validation fail, cluster-id:%d, ip:%s, required-ip:%s 
+  211 0x0006C1D0  .rdata   W  [%s], %s; register game fail, session already exists, old-session:0x%016I64X
+  212 0x0006C270  .rdata   W  == CRASH == [%s], %s; replace world channel fail, worldId:%d
+  213 0x0006C2F0  .rdata   W  [%s], %s; close old session, old-session:0x%016I64X
+  214 0x0006C358  .rdata   A  hiCihihqqqCihqqhQ;;CihihqqqCihqqhQ;;
+  215 0x0006C380  .rdata   W  [%s], %s; hello success, cluster-Id:%d, ip:%s
+  216 0x0006C3DE  .rdata   W  hHandleRankingGame_PingReq
+  217 0x0006C420  .rdata   W  [%s], %s; ping failed; decompose failed
+  218 0x0006C470  .rdata   W  [%s], %s; ping received, cluster-id:%d, count:%I64d
+  219 0x0006C4E0  .rdata   W  [game], 0x%.16I64X, %I64d, not authed session, session:0x%.16I64X
+  220 0x0006C564  .rdata   A  hqQqc
+  221 0x0006C570  .rdata   W  [game], 0x%.16I64X, %I64d, failed to decompose packet
+  222 0x0006C5E0  .rdata   W  [game], 0x%.16I64X, %I64d, invalid param, cmd:%d, tid:0x%I64X, playerType:%d, playerId:0x%I64X, seasonContentsType:%d
+  223 0x0006C6D0  .rdata   W  [game], 0x%.16I64X, %I64d, has no score, cmd:%d, tid:0x%I64X, playerType:%d, playerId:0x%I64X, seasonContentsType:%d
+  224 0x0006C7C0  .rdata   W  [game], 0x%.16I64X, %I64d, failed to get ranking with top ranker, cmd:%d, tid:0x%I64X, playerType:%d, playerId:0x%I64X, seasonContentsType:%d
+  225 0x0006C8E0  .rdata   W  [game], 0x%.16I64X, %I64d, failed to compose response packet, cmd:%d, tid:0x%I64X, playerType:%d, playerId:0x%I64X, seasonContentsType:%d
+  226 0x0006C9F8  .rdata   A  hihqCihhchiqq;
+  227 0x0006CA10  .rdata   W  [game], 0x%.16I64X, %I64d, invalid param, cmd:%d, wid:%d, pcdbid:0x%I64X
+  228 0x0006CAB0  .rdata   W  [game], 0x%.16I64X, %I64d, failed to compose packet
+  229 0x0006CB20  .rdata   W  [game], 0x%.16I64X, %I64d, failed to compose response packet
+  230 0x0006CBB0  .rdata   W  [game], 0x%.16I64X, %I64d, sent retrieve pc ranking result list failure ack, cmd:%d, wid:%d, pcdbid:0x%I64X, failReason:%d
+  231 0x0006CCF0  .rdata   W  infogate
+  232 0x0006CD08  .rdata   W  InfoGateChannel::send
+  233 0x0006CD38  .rdata   W  InfoGateChannel.cpp
+  234 0x0006CD70  .rdata   W  [infogatemgr], infogate session manager initialized, packet-handler-list:%p, cmd-offset:%d
+  235 0x0006CE30  .rdata   W  [infogatemgr], infogate session manager finalized
+  236 0x0006CEA0  .rdata   W  [infogatemgr], setup infogate list fail, invalid xmlfile
+  237 0x0006CF20  .rdata   W  [infogatemgr], setup infogate list fail, %s missing
+  238 0x0006CF90  .rdata   W  [infogatemgr], setup infogate list fail, create xmlreader fail
+  239 0x0006D010  .rdata   W  [infogatemgr], setup infogate list fail, xml version mismatch, current-version:%s, load-version:%s
+  240 0x0006D0E0  .rdata   W  [infogatemgr], setup infogate list fail, init xmlreader fail
+  241 0x0006D160  .rdata   W  [infogatemgr], setup infogate list fail, read xml file fail
+  242 0x0006D1E0  .rdata   W  [infogatemgr], setup infogate list exception, invalid attribute value, line:%d
+  243 0x0006D280  .rdata   W  [infogatemgr], setup infogate list exception, unknown element '%s', line:%d
+  244 0x0006D320  .rdata   W  [infogatemgr], setup infogate list with xml complete, xml:%s
+  245 0x0006D3A0  .rdata   W  [infogatemgr], setup infogate list fail, null list
+  246 0x0006D410  .rdata   W  [infogatemgr], infogate #%d's ip/port changed, ip:%s, port:%d
+  247 0x0006D490  .rdata   W  [infogatemgr], infogate #%d added, ip:%s, port:%d
+  248 0x0006D500  .rdata   W  [infogatemgr], setup infogate list complete, infogate-count:%d
+  249 0x0006D580  .rdata   W  [infogatemgr], infogate load ok, final-count:%d, xml:%s
+  250 0x0006D5F0  .rdata   W  [infogatemgr], infogate load fail; load xml fail
+  251 0x0006D660  .rdata   W  InfoGateChannelMgr::BroadcastChangedRankingList
+  252 0x0006D6C0  .rdata   W  [%s], %s; ok, seasonContentsType:%d, changedTime:0x%I64X
+  253 0x0006D740  .rdata   W  == CRASH == [infogatemgr], create infogate list xml fail, invalid parameter
+  254 0x0006D7E0  .rdata   W  [infogatemgr], create infogate list xml fail, create file fail
+  255 0x0006D860  .rdata   W  [infogatemgr], create infogate list xml fail, analyze path fail
+  256 0x0006D8E0  .rdata   W  [infogatemgr], create infogate list xml fail, not fully qualified file name, xml:%s
+  257 0x0006D990  .rdata   W  [infogatemgr], create infogate list xml fail, make path fail
+  258 0x0006DA10  .rdata   W  [infogatemgr], create infogate list xml fail, make directory fail
+  259 0x0006DA98  .rdata   W  <infogate-list>
+  260 0x0006DAC0  .rdata   W      <!-- <infogate wid='[infogate-id]' ip-address='[internal-IP]' internal-port='[internal-port]'/> -->
+  261 0x0006DB98  .rdata   W  </infogate-list>
+  262 0x0006DBC0  .rdata   W  [infogatemgr], register infogate fail; null infogate parameter
+  263 0x0006DC40  .rdata   W  [infogatemgr], infogate registered, wid:%d, ip:%s, port:%d
+  264 0x0006DCC0  .rdata   W  [infogatemgr], register infogate fail; already exists, req-wid:%d, req-ip:%s, req-port:%d
+  265 0x0006DD80  .rdata   W  [infogatemgr], replace infogate fail; null parameter
+  266 0x0006DDF0  .rdata   W  [infogate], 0x%.16I64X, %I64d, accept
+  267 0x0006DE40  .rdata   W  == CRASH == [infogate], 0x%.16I64X, %I64d, connect, invalid call
+  268 0x0006DED0  .rdata   W  [infogate], 0x%.16I64X, %I64d, close
+  269 0x0006DF20  .rdata   W  [infogate], 0x%.16I64X, %I64d, close without channel
+  270 0x0006DF90  .rdata   W  InfoGateChannelMgr::PacketHandler
+  271 0x0006DFE0  .rdata   W  [infogate], 0x%.16I64X, %I64d, handle fail, no such cmd, cmd:%d
+  272 0x0006E060  .rdata   W  [infogate], 0x%.16I64X, %I64d, handle start, cmd:%d
+  273 0x0006E0D0  .rdata   W  [infogate], 0x%.16I64X, %I64d, handle end, cmd:%d
+  274 0x0006E140  .rdata   W  [infogate], 0x%.16I64X, %I64d, invalid packet command of not authorized session, command:%d, portId:%u, sessionIndex:%u
+  275 0x0006E2A8  .rdata   W  HandleRankingInfoGate_HelloReq
+  276 0x0006E2E8  .rdata   W  InfoGatePacketHandler.cpp
+  277 0x0006E330  .rdata   W  [%s], %s; invalid packet version, infogate-id:%d, ranking-infogate-packet-version:%d, client version:%d
+  278 0x0006E400  .rdata   W  [%s], %s; service not available, infogate-packet-version:%d, infogate-id:%d, internal-port:%d
+  279 0x0006E4C0  .rdata   W  [%s], %s; decomposed packet, infogate-packet-version:%d, infogate-id:%d, internal-port:%d
+  280 0x0006E580  .rdata   W  [%s], %s; register infogate fail, not capable infogate, infogate-id:%d
+  281 0x0006E610  .rdata   W  [%s], %s; register infogate fail, ip validation fail, infogate-id:%d, ip:%s, required-ip:%s 
+  282 0x0006E6D0  .rdata   W  [%s], %s; register infogate fail, port validation fail, infogate-id:%d, ip:%s, port:%d, required-port:%d 
+  283 0x0006E7B0  .rdata   W  [%s], %s; register infogate fail, session already exists, old-session:0x%016I64X
+  284 0x0006E860  .rdata   W  == CRASH == [%s], %s; replace infogate channel fail, infogateId:%d
+  285 0x0006E8F0  .rdata   W  [%s], %s; register infogate fail, fetch current season contents list fail, infogate-id:%d, ip:%s, port:%d, required-port:%d 
+  286 0x0006E9F0  .rdata   W  [%s], %s; hello success, infogateId:%d, ip:%s
+  287 0x0006EA50  .rdata   W  HandleRankingInfoGate_RetrieveRankingListReq
+  288 0x0006EAB0  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, not authed session, session:0x%.16I64X
+  289 0x0006EB40  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, wid:%d, seasonContentsType:%d
+  290 0x0006EC00  .rdata   W  HandleRankingInfoGate_RetrieveTimeAttackBestRecordReq
+  291 0x0006EC6C  .rdata   A  hocciq
+  292 0x0006EC80  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, decompose packet fail, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  293 0x0006EE40  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, invalid param, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  294 0x0006EFF0  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, invalid season contents type time attack, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  295 0x0006F1E0  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, service not available, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  296 0x0006F3A0  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, failed to get log summary, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  297 0x0006F570  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, failed to get guild member, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  298 0x0006F740  .rdata   A  hocciqss
+  299 0x0006F750  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, send ok, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  300 0x0006F900  .rdata   W  [%s], %s; 0x%.16I64X, %I64d, send fail, cmd:%d, wid:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  301 0x0006FAA8  .rdata   W  job context
+  302 0x0006FAC0  .rdata   W  JobContext.cpp
+  303 0x0006FAE0  .rdata   W  RetrieveRankingResultListJob::verifyParameter
+  304 0x0006FB40  .rdata   W  [%s], %s; already loaded, worldId:%d, playerId:0x%I64X
+  305 0x0006FBB0  .rdata   W  RetrieveRankingResultListJob::handleJob
+  306 0x0006FC00  .rdata   W  [%s], %s; failed to retrieve ranking result list, dbRetValue:%d
+  307 0x0006FC80  .rdata   W  RetrieveRankingResultListJob::verifyResultInfo
+  308 0x0006FCE0  .rdata   W  == CRASH == [%s], %s; invalid param, worldId:%d, playerId:%d
+  309 0x0006FD60  .rdata   W  == CRASH == [%s], %s; failed to get ranking season mgr for verify result info, worldId:%d, playerId:%d
+  310 0x0006FE30  .rdata   W  InsertPlayerRatingScoreJob::Initialize
+  311 0x0006FE80  .rdata   W  == CRASH == [%s], %s; invalid param, packet:%p
+  312 0x0006FEE0  .rdata   A  hiqQqhQiQqchsqcqss
+  313 0x0006FF00  .rdata   W  [%s], %s; failed to decompose packet, packet:%p
+  314 0x0006FF60  .rdata   W  [%s], %s; initialize ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  315 0x000702B0  .rdata   W  InsertPlayerRatingScoreJob::ReplySuccess
+  316 0x00070310  .rdata   W  == CRASH == [%s], %s; invalid param, session:%p
+  317 0x00070370  .rdata   A  hiqQqhQiQcii
+  318 0x00070380  .rdata   W  [%s], %s; insert player season score ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, ranking:%d, rankingPerJob:%d
+  319 0x00070730  .rdata   W  InsertPlayerRatingScoreJob::ReplyFailure
+  320 0x00070788  .rdata   A  hiqQqhQcE
+  321 0x000707A0  .rdata   W  [%s], %s; insert player season score fail, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, failReason:%d
+  322 0x00070B30  .rdata   W  InsertPlayerRatingScoreJob::verifyParameter
+  323 0x00070B90  .rdata   W  [%s], %s; failed to insert player rating score, invalid param, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  324 0x00070F30  .rdata   W  InsertPlayerRatingScoreJob::handleJob
+  325 0x00070F80  .rdata   W  == CRASH == [%s], %s; failed to insert player season score, invalid ranking board manager, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  326 0x00071350  .rdata   W  == CRASH == [%s], %s; failed to get ranking season mgr, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  327 0x000716E0  .rdata   W  [%s], %s; is expired ranking season, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  328 0x00071A50  .rdata   W  [%s], %s; failed to insert player season score, dbRetValue:%d, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  329 0x00071DF0  .rdata   W  [%s], %s; failed to insert player season score, blocked player, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  330 0x00072190  .rdata   W  [%s], %s; failed to insert player season score, invalid player type, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  331 0x00072540  .rdata   W  [%s], %s; is not rankable score, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  332 0x000728A0  .rdata   W  == CRASH == [%s], %s; failed to delete old score, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  333 0x00072C20  .rdata   W  [%s], %s; failed to add player, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  334 0x00072F80  .rdata   W  [%s], %s; failed to insert ranking board, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  335 0x000732F0  .rdata   W  [%s], %s; failed to update ranking board, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, oldScore:%016I64X %016I64X %016I64X
+  336 0x000736B0  .rdata   W  InsertRankingScoreJob::Initialize
+  337 0x00073700  .rdata   W  == CRASH == [%s], %s; insert ranking score job initialize fail, invalid param, packet:%p
+  338 0x000737B8  .rdata   A  hiqqhQqqqchscqss
+  339 0x000737D0  .rdata   W  [%s], %s; insert ranking score job initialize ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  340 0x00073B60  .rdata   W  InsertRankingScoreJob::ReplySuccess
+  341 0x00073BB0  .rdata   W  == CRASH == [%s], %s; insert ranking score job, reply success, invalid session, session:%p
+  342 0x00073C68  .rdata   A  hiqqhQqcii
+  343 0x00073C80  .rdata   W  [%s], %s; insert ranking score ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, ranking:%d, rankingPerJob:%d
+  344 0x00074030  .rdata   W  InsertRankingScoreJob::ReplyFailure
+  345 0x00074080  .rdata   W  == CRASH == [%s], %s; insert ranking score job reply failure, invalid session, session:%p
+  346 0x00074138  .rdata   A  hiqqhQcE
+  347 0x00074150  .rdata   W  [%s], %s; insert ranking score job fail, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, failReason:%d
+  348 0x000744F0  .rdata   W  InsertRankingScoreJob::verifyParameter
+  349 0x00074540  .rdata   W  [%s], %s; failed to insert ranking score, invalid param, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  350 0x000748E0  .rdata   W  InsertRankingScoreJob::handleJob
+  351 0x00074930  .rdata   W  == CRASH == [%s], %s; invalid ranking board manager, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  352 0x00074CD0  .rdata   W  == CRASH == [%s], %s; failed to get ranking season mgr, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  353 0x00075070  .rdata   W  [%s], %s; is expired ranking season, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  354 0x000753F0  .rdata   W  [%s], %s; failed to insert ranking score, dbRetValue:%d, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  355 0x00075790  .rdata   W  [%s], %s; failed to insert player season score, blocked player, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  356 0x00075B40  .rdata   W  [%s], %s; is not rankable score, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  357 0x00075EB0  .rdata   W  == CRASH == [%s], %s; failed to delete old score, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  358 0x00076240  .rdata   W  [%s], %s; failed to add player, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  359 0x000765B0  .rdata   W  [%s], %s; failed to insert ranking board, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  360 0x00076930  .rdata   W  [%s], %s; failed to update ranking board, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d, oldScore:%016I64X %016I64X %016I64X
+  361 0x00076D00  .rdata   W  DeleteBlackListJob::Initialize
+  362 0x00076D50  .rdata   W  [%s], %s; initialize ok, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  363 0x00076DE0  .rdata   W  DeleteBlackListJob::ReplySuccess
+  364 0x00076E30  .rdata   W  [%s], %s; delete black list job ok, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  365 0x00076EE0  .rdata   W  DeleteBlackListJob::ReplyFailure
+  366 0x00076F30  .rdata   W  [%s], %s; delete black list job fail, tid:0x%I64X, playerId:0x%I64X, playerType:%d, failReason:%d
+  367 0x00076FF8  .rdata   W  DeleteBlackListJob::handleJob
+  368 0x00077040  .rdata   W  [%s], %s; failed to delete black list job, dbRetValue:%d, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  369 0x00077110  .rdata   W  InsertBlackListJob::Initialize
+  370 0x00077150  .rdata   W  InsertBlackListJob::ReplySuccess
+  371 0x000771A0  .rdata   W  [%s], %s; insert black list job ok, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  372 0x00077250  .rdata   W  InsertBlackListJob::ReplyFailure
+  373 0x000772A0  .rdata   W  [%s], %s; insert black list job fail, tid:0x%I64X, playerId:0x%I64X, playerType:%d, failReason:%d
+  374 0x00077368  .rdata   W  InsertBlackListJob::handleJob
+  375 0x000773B0  .rdata   W  [%s], %s; failed to insert black list job, dbRetValue:%d, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  376 0x00077480  .rdata   W  [%s], %s; failed to insert black list job, invalid ranking board manager, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  377 0x00077570  .rdata   W  [%s], %s; failed to insert black list job, invalid ranking season manager, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  378 0x00077660  .rdata   W  [%s], %s; failed to delete black list job, failed to get activated season info, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  379 0x00077760  .rdata   W  [%s], %s; failed to delete player score, tid:0x%I64X, playerId:0x%I64X, playerType:%d
+  380 0x00077810  .rdata   W  DeletePlayerJob::Initialize
+  381 0x00077850  .rdata   W  [%s], %s; initialize ok, playerType:%d, playerId:0x%I64X
+  382 0x000778C8  .rdata   W  DeletePlayerJob::handleJob
+  383 0x00077900  .rdata   W  [%s], %s; delete player job, failed to insert black list, dbRetValue:%d, playerType:%d, playerId:0x%I64X
+  384 0x000779E0  .rdata   W  [%s], %s; delete player job, invalid ranking board manager, playerType:%d, playerId:0x%I64X
+  385 0x00077AA0  .rdata   W  [%s], %s; delete player job, invalid ranking season manager, playerType:%d, playerId:0x%I64X
+  386 0x00077B60  .rdata   W  [%s], %s; delete player job, failed to get activated season info, playerType:%d, playerId:0x%I64X
+  387 0x00077C30  .rdata   W  [%s], %s; delete player job, failed to get player, playerType:%d, playerId:0x%I64X
+  388 0x00077CE0  .rdata   W  [%s], %s; delete player job, failed to delete score, playerType:%d, playerId:0x%I64X
+  389 0x00077D90  .rdata   W  [%s], %s; delete player job, delete score ok, seasonContentsType:%d, playerType:%d, playerId:0x%I64X
+  390 0x00077E60  .rdata   W  LoadGuildRankingResultListJob::verifyParameter
+  391 0x00077EC0  .rdata   W  [%s], %s; already loaded, clusterId:%d, startSearchKey:0x%I64X
+  392 0x00077F40  .rdata   W  LoadGuildRankingResultListJob::handleJob
+  393 0x00077FA0  .rdata   W  LoadGuildRankingResultListJob::verifyResultInfo
+  394 0x00078000  .rdata   W  == CRASH == [%s], %s; invalid param, clusterId:%d, startSearchKey:0x%I64X
+  395 0x000780A0  .rdata   W  == CRASH == [%s], %s; failed to get ranking season mgr for verify result info, clusterId:%d, startSearchKey:0x%I64X
+  396 0x00078190  .rdata   W  LoadGuildRankingResultListJob::Initialize
+  397 0x000781F0  .rdata   W  [%s], %s; initialize ok, clusterId:%d, startSearchKey:%d
+  398 0x00078270  .rdata   W  LoadGuildRankingResultListJob::ReplySuccess
+  399 0x000782C8  .rdata   A  hihqChqchhihiqq;
+  400 0x000782E0  .rdata   W  [%s], %s; reply success, clusterId:%d, startSearchKey:%d
+  401 0x00078360  .rdata   W  LoadGuildRankingResultListJob::ReplyFailure
+  402 0x000783C0  .rdata   W  [%s], %s; replay fail, clusterId:%d, startSearchKey:%d, failReason:%d
+  403 0x00078450  .rdata   W  E:\DailyBuild01\RankingDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\StlMemory.h
+  404 0x000785B0  .rdata   W  [manage], accepted manager session, session-id:0x%I64X
+  405 0x00078620  .rdata   W  ManageChannel.cpp
+  406 0x00078650  .rdata   W  [manage], connect forbidden, session-id:0x%I64X
+  407 0x000786B0  .rdata   W  [manage], closed, mgt-wid:%d, session-id:0x%I64X
+  408 0x00078720  .rdata   W  [manage], not authed session closed, session-id:0x%I64X
+  409 0x00078790  .rdata   W  == CRASH == [manage], handle packet failed; invalid parameter
+  410 0x00078810  .rdata   W  [manage], handle packet failed; invalid packet size, size:%d, session-id:0x%I64X
+  411 0x000788C0  .rdata   W  [manage], handle packet failed; packet command out of range, cmd:%d, session-id:0x%I64X
+  412 0x00078970  .rdata   W  [manage], handle packet failed; handler not exists, cmd:%d, session-id:0x%I64X
+  413 0x00078A10  .rdata   W  [manage], handle begin, cmd:%d, session-id:0x%I64X
+  414 0x00078A80  .rdata   W  [manage], handle end, cmd:%d, session-id:0x%I64X
+  415 0x00078AF0  .rdata   W  [manage], handle begin, cmd:%d, session-id:0x%I64X, mgt-wid:%d
+  416 0x00078B70  .rdata   W  [manage], handle end, cmd:%d, session-id:0x%I64X, mgt-wid:%d
+  417 0x00078BF0  .rdata   W  [manage], handle packet fail; unknown handler type, cmd:%d, session-id:0x%I64X
+  418 0x00078C90  .rdata   W  PlayerManager.cpp
+  419 0x00078CF8  .rdata   W  rankingBoardMgr
+  420 0x00078D18  .rdata   W  RankingBoardManager.cpp
+  421 0x00078D50  .rdata   W  RankingBoardManager::Initialize
+  422 0x00078D90  .rdata   W  == CRASH == [%s], %s; invalid ranking borad list
+  423 0x00078E00  .rdata   W  [%s], %s; invalid init data, seasonContentsType:%d, maxLevel:%d, prob:%d, maxNodeCount:%d
+  424 0x00078EC0  .rdata   W  == CRASH == [%s], %s; invalid ranking board list, boardIndex:%d
+  425 0x00078F40  .rdata   W  == CRASH == [%s], %s; fail to alloc SkipListExManager, boardIndex:%d
+  426 0x00078FD0  .rdata   W  == CRASH == [%s], %s; fail to initialize SkipListExManager, maxLevel:%d, prob:%d, maxNodeCount:%d
+  427 0x000790A0  .rdata   W  [%s], %s; initialize SkipListExManager ok, boardIndex:%d, maxLevel:%d, prob:%d, maxNodeCount:%d
+  428 0x00079160  .rdata   W  [%s], %s; ok, boardCount:%d
+  429 0x000791A0  .rdata   W  RankingBoardManager::InsertScoreForRatingScoreType
+  430 0x00079210  .rdata   W  [%s], %s; invalid param, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X, rankingBoardList:%p
+  431 0x000793A0  .rdata   W  [%s], %s; invalid player type, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X
+  432 0x00079510  .rdata   W  [%s], %s; skiplistexmanager is null, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X
+  433 0x00079690  .rdata   W  [%s], %s; failed to insert score, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X, innerBoardIndex:%d
+  434 0x00079830  .rdata   W  [%s], %s; failed to update ranking score in player info, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X
+  435 0x000799E0  .rdata   W  [%s], %s; ok, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, job:%d, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, requestTime:0x%I64X, ranking:%d, rankingPerJob:%d
+  436 0x00079B70  .rdata   W  RankingBoardManager::UpdateScoreForRatingScoreType
+  437 0x00079BE0  .rdata   W  [%s], %s; invalid param, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, rankingBoardList:%p, player%p
+  438 0x00079E60  .rdata   W  [%s], %s; invalid player type, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s
+  439 0x0007A0B0  .rdata   W  [%s], %s; skiplistexmanager is null, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s
+  440 0x0007A300  .rdata   W  [%s], %s; failed to insert score, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, innerBoardIndex:%d
+  441 0x0007A580  .rdata   W  [%s], %s; failed to update ranking score in player info, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s
+  442 0x0007A800  .rdata   W  [%s], %s; ok, player:%p, seasonContentsType:%d, oldScore:%016I64X %016I64X %016I64X, playerId:0x%I64X, job:%d, primaryScore:0x%I64X, secondaryScore:0x%I64X, requestTime:0x%I64X, logId:0x%I64X, playerName:%s, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, ranking:%d, rankingPerJob:%d
+  443 0x0007AA60  .rdata   W  RankingBoardManager::GetRankingWithTopRanker
+  444 0x0007AAC0  .rdata   W  [%s], %s; invalid param, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  445 0x0007ABA0  .rdata   W  [%s], %s; skiplistexmanager is null, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  446 0x0007ACA0  .rdata   W  [%s], %s; failed to search, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  447 0x0007AD80  .rdata   W  [%s], %s; invalid rewardgroupid, ranking:%d, rankingPerJob:%d, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  448 0x0007AEB0  .rdata   W  [%s], %s; no such rewardgroupdata, ranking:%d, rankingPerJob:%d, rewardGroupId:%d, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  449 0x0007B000  .rdata   W  [%s], %s; failed to lookup top ranker, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  450 0x0007B100  .rdata   W  [%s], %s; invalid lookup output value, input index:%d, ranking:%d, seasonContentsType:%d, playerType:%d, playerId:0x%I64X, playerJob:%d, score:0x%I64X
+  451 0x0007B230  .rdata   W  RankingBoardManager::GetRankingLogSummary
+  452 0x0007B290  .rdata   W  [%s], %s; invalid param, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  453 0x0007B400  .rdata   W  [%s], %s; skiplistexmanager is null, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  454 0x0007B590  .rdata   W  [%s], %s; failed to lookup ranker, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  455 0x0007B710  .rdata   W  [%s], %s; invalid lookup output value, input rankingListIndex:%d, ranking:%d, tid:%08X-%04X-%04X-%02X%02X-%02X%02X%02X%02X%02X%02X, seasonContentsType:%d, job:%d, rankingPerJob:%d, guildMemberPcId:0x%I64X, rankerName:%s bestRecord:%s
+  456 0x0007B8F0  .rdata   W  RankingBoardManager::FetchRankingList
+  457 0x0007B940  .rdata   W  [%s], %s; failed to lookup boardIndex:%d, listIndex:%d
+  458 0x0007B9B0  .rdata   W  [%s], %s; failed to get ranking list mgr,
+  459 0x0007BA10  .rdata   W  [%s], %s; failed to make ranking list,
+  460 0x0007BA60  .rdata   W  [%s], %s; ok, 
+  461 0x0007BA80  .rdata   W  RankingBoardManager::allocContentsRankingListInfo
+  462 0x0007BAF0  .rdata   W  [%s], %s; failed to alloc lookupoutput, contentsRankingListInfoIndex:%d, contentsRankingListInfo:%p, listIndex:%d
+  463 0x0007BBE0  .rdata   W  RankingBoardManager::freeContentsRankingListInfo
+  464 0x0007BC50  .rdata   W  [%s], %s; failed to free LookupOutput, skipListIndex:%d, LookupOutput:%p
+  465 0x0007BCF0  .rdata   W  == CRASH == [%s], %s; failed to free contents ranking list info, missmatch info, list:%p, listCount:%d
+  466 0x0007BDC0  .rdata   W  RankingBoardManager::DeleteScore
+  467 0x0007BE10  .rdata   W  [%s], %s; [rbm], DeleteScore, invalid player type, player:%p, seasonContentsType:%d, %016I64X %016I64X %016I64X, playerType:%d, playerId:0x%I64X
+  468 0x0007BF40  .rdata   W  [%s], %s; [rbm], DeleteScore, failed to delete score in ranking board list, player:%p, seasonContentsType:%d, %016I64X %016I64X %016I64X, playerType:%d, playerId:0x%I64X
+  469 0x0007C098  .rdata   W  path
+  470 0x0007C0B0  .rdata   W  accumulate-season-interim-score-period
+  471 0x0007C100  .rdata   W  ranking-list-update-period
+  472 0x0007C138  .rdata   W  pc-list-hash-count
+  473 0x0007C160  .rdata   W  skip-list-ex-max-node-count
+  474 0x0007C198  .rdata   W  skip-list-ex-prob
+  475 0x0007C1C0  .rdata   W  skip-list-ex-max-level
+  476 0x0007C1F0  .rdata   W  max-search-count-one-time
+  477 0x0007C228  .rdata   W  max-ranking-count
+  478 0x0007C250  .rdata   W  max-ranking-list-count-per-contents
+  479 0x0007C298  .rdata   W  service-world-id
+  480 0x0007C2C0  .rdata   W  manage-listen-port
+  481 0x0007C2E8  .rdata   W  infogate-listen-port
+  482 0x0007C318  .rdata   W  world-listen-port
+  483 0x0007C340  .rdata   W  timer-max-time
+  484 0x0007C360  .rdata   W  timer-interval
+  485 0x0007C380  .rdata   W  dump-type
+  486 0x0007C398  .rdata   W  max-world
+  487 0x0007C3B0  .rdata   W  worker-thread
+  488 0x0007C3D0  .rdata   W  transaction-log-path
+  489 0x0007C400  .rdata   W  config-path
+  490 0x0007C418  .rdata   W  log-path
+  491 0x0007C430  .rdata   W  cert-file
+  492 0x0007C448  .rdata   W  data-path
+  493 0x0007C460  .rdata   W  root-path
+  494 0x0007C478  .rdata   W  rankingd.config.xml
+  495 0x0007C4A0  .rdata   W  skip list ex max node count
+  496 0x0007C4D8  .rdata   W  skip list ex prob
+  497 0x0007C500  .rdata   W  skip list ex max level
+  498 0x0007C530  .rdata   W  skiplistex configuration
+  499 0x0007C570  .rdata   W  accumulate season interim score period 600(sec)
+  500 0x0007C5D0  .rdata   W  ranking list update period 600000msec(default)
+  501 0x0007C630  .rdata   W  pc list hash count 10(default)
+  502 0x0007C670  .rdata   W  max search count one time(default 1000)
+  503 0x0007C6C0  .rdata   W  max ranking count
+  504 0x0007C6F0  .rdata   W  max ranking list count per contents. 10 : default
+  505 0x0007C758  .rdata   W  service world id
+  506 0x0007C780  .rdata   W  ranking service configuration
+  507 0x0007C7C0  .rdata   W  management listen port
+  508 0x0007C7F0  .rdata   W  infogate listen port
+  509 0x0007C820  .rdata   W  world listen port
+  510 0x0007C848  .rdata   W  network configuration
+  511 0x0007C878  .rdata   W  max time of timer(sec)
+  512 0x0007C8A8  .rdata   W  interval of timer(msec)
+  513 0x0007C8E0  .rdata   W  0: no dump, 1: minimal dump(default), 2: full dump
+  514 0x0007C950  .rdata   W  0 means default internal session count
+  515 0x0007C9A0  .rdata   W  0 is system recommend
+  516 0x0007C9D0  .rdata   W  system configuration
+  517 0x0007CA00  .rdata   W  certification file path
+  518 0x0007CA30  .rdata   W  certification
+  519 0x0007CA50  .rdata   W  full transaction log directory
+  520 0x0007CA90  .rdata   W  full config path. (game-list.xml path)
+  521 0x0007CAE0  .rdata   W  full log path
+  522 0x0007CB00  .rdata   W  full data path 
+  523 0x0007CB20  .rdata   W  full root path
+  524 0x0007CB40  .rdata   W  config
+  525 0x0007CB50  .rdata   W  infogate-list.config.xml
+  526 0x0007CB88  .rdata   W  game-list.config.xml
+  527 0x0007CBB8  .rdata   W  rankingd
+  528 0x0007CBD0  .rdata   W  RankingDaemon
+  529 0x0007CBF0  .rdata   W  BnS rankingd
+  530 0x0007CC10  .rdata   W  Blade&Soul Ranking Daemon
+  531 0x0007CC48  .rdata   W  [cooldown], not started
+  532 0x0007CC78  .rdata   W  RankingDaemon.cpp
+  533 0x0007CCA0  .rdata   W  [cooldown], report status, remain-job-count:%d, remain-time:%d(sec)
+  534 0x0007CD30  .rdata   W  [cooldown], fail; some jobs remains; u may try SHUTDOWN UNSAFELY or retry COOLDOWN
+  535 0x0007CDE0  .rdata   W  [cooldown], fail; add timer fail; u may try SHUTDOWN UNSAFELY or retry COOLDOWN
+  536 0x0007CE80  .rdata   W  [cooldown], start fail; already running
+  537 0x0007CED0  .rdata   W  [cooldown], start fail; add timer fail
+  538 0x0007CF20  .rdata   W  [cooldown], start, period:%d(msec), duration:%d(msec)
+  539 0x0007CF90  .rdata   W  packet ranking-game %d.0
+  540 0x0007CFC8  .rdata   W  packet ranking-infogate %d.0
+  541 0x0007D008  .rdata   W  data %s %d.%d
+  542 0x0007D028  .rdata   W  lib xmlreader %s.0
+  543 0x0007D050  .rdata   W  security cert %d.0
+  544 0x0007D080  .rdata   W  RankingDaemon::FailedEventObjectHandler
+  545 0x0007D0D0  .rdata   W  == CRASH == [%s], %s; invalid parameter, eventObject:0x%p
+  546 0x0007D150  .rdata   W  [%s], %s; unknown event object id, id: %d, object: %p
+  547 0x0007D1C0  .rdata   W  RankingDaemon::initLog
+  548 0x0007D1F0  .rdata   W  [%s], %s; failed to load config, config:0x%p
+  549 0x0007D250  .rdata   W   %s %s
+  550 0x0007D260  .rdata   W  [%s], %s; failed to initialize console media
+  551 0x0007D2C0  .rdata   W  [%s], %s; failed to initialize log file media
+  552 0x0007D320  .rdata   W  [%s], %s; invalid configuration
+  553 0x0007D360  .rdata   W  RankingDaemon::initialize
+  554 0x0007D3A0  .rdata   W  [%s], %s; cannot execute, error:%d
+  555 0x0007D3F0  .rdata   W  [perf-counter], cannot initialize performance counter
+  556 0x0007D460  .rdata   W  ranking_%d
+  557 0x0007D480  .rdata   W  [perf-counter], cannot create performance counter instance, name:%s
+  558 0x0007D510  .rdata   W  [perf-counter], cannot initialize performance counter instance, name:%s
+  559 0x0007D5A0  .rdata   W  [%s], %s; failed to initialize db, dbId:%d
+  560 0x0007D600  .rdata   W  [%s], %s; failed to initialize data manager.
+  561 0x0007D660  .rdata   W  [%s], %s; failed to load matching-ruledata.
+  562 0x0007D6C0  .rdata   W  [%s], %s; invalid config world id, configWorldId:%d
+  563 0x0007D730  .rdata   W  [%s], %s; succeeded to check database world id, worldId:%d
+  564 0x0007D7B0  .rdata   W  [%s], %s; failed to alloc player manager
+  565 0x0007D810  .rdata   W  [%s], %s; failed to alloc player manager initialize, pcListHashCount:%d
+  566 0x0007D8A0  .rdata   W  [%s], %s; failed to alloc ranking board manger
+  567 0x0007D900  .rdata   W  [%s], %s; failed to alloc ranking list manager
+  568 0x0007D960  .rdata   W  RankingDaemon::initNetwork
+  569 0x0007D9A0  .rdata   W  [%s], %s; failed to initialize network
+  570 0x0007D9F0  .rdata   W  [%s], %s; setup manage port fail.
+  571 0x0007DA40  .rdata   W  [%s], %s; setup manage port ok, port:%d
+  572 0x0007DA90  .rdata   W  [%s], %s; failed to make infogate config file path, configPath:%s, configFileName:%s
+  573 0x0007DB40  .rdata   W  [%s], %s; setup infogate list fail, infoGateConfigFileName:%s
+  574 0x0007DBC0  .rdata   W  [%s], %s; failed to open infogate listen port, portId:%u, portNumber:%u
+  575 0x0007DC50  .rdata   W  [%s], %s; open infogate port ok, port:%d
+  576 0x0007DCB0  .rdata   W  [%s], %s; failed to make game config file path, configPath:%s, configFileName:%s
+  577 0x0007DD60  .rdata   W  [%s], %s; setup game list fail, gameConfigFileName:%s
+  578 0x0007DDD0  .rdata   W  [%s], %s; failed to open world listen port, portId:%u, portNumber:%u
+  579 0x0007DE60  .rdata   W  [%s], %s; open world port ok, port:%d
+  580 0x0007DEB0  .rdata   W  [%s], %s; success
+  581 0x0007DED8  .rdata   W  RankingDaemon::onStart
+  582 0x0007DF08  .rdata   W  [%s], %s; Ready
+  583 0x0007DF30  .rdata   W  RankingDaemon::loadAllDataFromDB
+  584 0x0007DF80  .rdata   W  [%s], %s; load result season fail, dbRetValue:%d
+  585 0x0007DFF0  .rdata   W  [%s], %s; load activated season fail, dbRetValue:%d
+  586 0x0007E060  .rdata   W  [%s], %s; resume accumulate season score fail
+  587 0x0007E0C0  .rdata   W  [%s], %s; failed to add accumulate season interim score job timer
+  588 0x0007E150  .rdata   W  [%s], %s; accumulate season interim score job timer started, currentTime:0x%I64X, interval:%d, remainTime:%d
+  589 0x0007E230  .rdata   W  [%s], %s; failed to get activated season contents type list
+  590 0x0007E2B0  .rdata   W  [%s], %s; activate season count is zero
+  591 0x0007E300  .rdata   W  [%s], %s; ranking board manager initialize ok, activateSeasonCount:%d
+  592 0x0007E390  .rdata   W  [%s], %s; failed to laod season score in ranking board
+  593 0x0007E400  .rdata   W  [%s], %s; failed to add ranking list maker timer
+  594 0x0007E470  .rdata   W  [%s], %s; ranking list maker timer started
+  595 0x0007E4D0  .rdata   W  [%s], %s; db data loading and ranking board making time : %I64d sec
+  596 0x0007E558  .rdata   W  RankingDaemon::openListenPort
+  597 0x0007E5A0  .rdata   W  [%s], %s; open manage port fail
+  598 0x0007E5E0  .rdata   W  [%s], %s; opened manage port successfully, portId:%u, portNumber:%u
+  599 0x0007E670  .rdata   W  [%s], %s; open infogate port fail
+  600 0x0007E6C0  .rdata   W  [%s], %s; opened infogate port successfully, portId:%u, portNumber:%u
+  601 0x0007E750  .rdata   W  [%s], %s; open game port fail
+  602 0x0007E790  .rdata   W  [%s], %s; opened game port successfully, portId:%u, portNumber:%u
+  603 0x0007E818  .rdata   W  RankingDaemon::startTimer
+  604 0x0007E850  .rdata   W  [%s], %s; start timer successfully, 
+  605 0x0007E8A0  .rdata   W  RankingDaemon::shutdown
+  606 0x0007E8D0  .rdata   W  [%s], %s; Shutdown
+  607 0x0007E8F8  .rdata   W  RankingDaemon::reload
+  608 0x0007E930  .rdata   W  [%s], %s; reload fail; invalid argument, argv:%p, argc:%d
+  609 0x0007E9A8  .rdata   W  [%s], %s; reload start
+  610 0x0007E9E0  .rdata   W  [%s], %s; failed to make world config file path, configPath:%s, configFileName:%s
+  611 0x0007EA90  .rdata   W  [%s], %s; setup infogate list fail, infogateConfigFileName:%s
+  612 0x0007EB10  .rdata   W  [%s], %s; reload(%s) success
+  613 0x0007EB50  .rdata   W  RankingDaemon::cooldown
+  614 0x0007EB80  .rdata   W  [%s], %s; cooldown start
+  615 0x0007EBB8  .rdata   W  [%s], %s; start cooldown fail
+  616 0x0007EE30  .rdata   W  {?=CALL dbo.usp_LoadGuildRankingResultList(?, ?, ?)}
+  617 0x0007EEA0  .rdata   W  {?=CALL dbo.usp_RetrieveRankingResultList(?, ?)}
+  618 0x0007EF10  .rdata   W  {?=CALL dbo.usp_InsertBlackList(?, ?)}
+  619 0x0007EF60  .rdata   W  {?=CALL dbo.usp_DeleteBlackList(?, ?)}
+  620 0x0007EFB0  .rdata   W  {?=CALL dbo.usp_InsertPlayerSeasonScore(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)}
+  621 0x0007F080  .rdata   W  {?=CALL dbo.usp_AccumulateSeasonInterimScore(?)}
+  622 0x0007F0F0  .rdata   W  {?=CALL dbo.usp_LoadSeasonScorePerJob(?, ?, ?)}
+  623 0x0007F150  .rdata   W  {?=CALL dbo.usp_LoadLastAccumulateSeasonScoreTaskTime}
+  624 0x0007F1C0  .rdata   W  {?=CALL dbo.usp_LoadSeasonResultSchedule(?)}
+  625 0x0007F220  .rdata   W  {?=CALL dbo.usp_LoadResultSeason}
+  626 0x0007F270  .rdata   W  {?=CALL dbo.usp_LoadActivatedSeason}
+  627 0x0007F2C8  .rdata   W  RankingDB::LoadActivatedSeason
+  628 0x0007F310  .rdata   W  == CRASH == [%s], %s; invalid parameter, seasonManager:0x%p
+  629 0x0007F388  .rdata   W  RankingDB.cpp
+  630 0x0007F3B0  .rdata   W  [%s], %s; failed to acquire transaction, dbId:%d
+  631 0x0007F420  .rdata   W  [%s], %s; failed to prepare sql, query:%s
+  632 0x0007F480  .rdata   W  [%s], %s; failed to execute stored procedure, dbRetValue:%d
+  633 0x0007F4F8  .rdata   W  [%s], %s; failed to fetch
+  634 0x0007F530  .rdata   W  [%s], %s; failed to add activated season info, rankingSeasonNumber:%d
+  635 0x0007F5C0  .rdata   W  [%s], %s; failed to load activated season result schedule, rankingSeasonNumber:%d
+  636 0x0007F668  .rdata   W  [%s], %s; failed to bind sql
+  637 0x0007F6A8  .rdata   W  RankingDB::LoadResultSeason
+  638 0x0007F6E0  .rdata   W  [%s], %s; failed to add result season info, rankingSeasonNumber:%d
+  639 0x0007F770  .rdata   W  [%s], %s; failed to load result season result schedule, rankingSeasonNumber:%d
+  640 0x0007F810  .rdata   W  RankingDB::LoadSeasonResultSchedule
+  641 0x0007F860  .rdata   W  [%s], %s; failed to add result schedule, rankingSeasonNumber:%d, rankingResultScheduleNumber:%d
+  642 0x0007F920  .rdata   W  RankingDB::LoadLastAccumulateSeasonScoreTaskTime
+  643 0x0007F988  .rdata   W  [%s], %s; sql no data
+  644 0x0007F9C0  .rdata   W  RankingDB::LoadSeasonScorePerJob
+  645 0x0007FA10  .rdata   W  == CRASH == [%s], %s; invalid parameter, scoreManager:0x%p
+  646 0x0007FA90  .rdata   W  == CRASH == [%s], %s; failed to add player, playerType:%d, seasonContentsType:%d, rankingSeasonNumber:%d, playerId:0x%I64X, playerName:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, lastModificationLogId:0x%I64X, lastModificationTime:0x%I64X, logSummary:%s
+  647 0x0007FD30  .rdata   W  == CRASH == [%s], %s; failed to insert score, playerType:%d, seasonContentsType:%d, rankingSeasonNumber:%d, playerId:0x%I64X, playerName:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, worldId:%d, job:%d, guildId:0x%I64X, guildName:%s, lastModificationLogId:0x%I64X, lastModificationTime:0x%I64X, logSummary:%s
+  648 0x0007FFD0  .rdata   W  RankingDB::AccumulateSeasonInterimScore
+  649 0x00080020  .rdata   W  RankingDB::InsertPlayerRatingScore
+  650 0x00080070  .rdata   W  [%s], %s; insert player season score ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:%d, ratingScore:%d, isWin:%d, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  651 0x000803E0  .rdata   W  RankingDB::InsertRankingScore
+  652 0x00080420  .rdata   W  [%s], %s; insert ranking score ok, rankingSeasonNumber:%d, requestId:0x%I64X, requestTime:0x%I64X, seasonConstentsType:%d, seasonContentsScheduleNumber:%d, playerId:0x%I64X, playerType:%d, playerName:%s, defaultPrimaryScore:0x%I64X, primaryScore:0x%I64X, secondaryScore:0x%I64X, worldId:%d, insertReason:%d, job:%d, guildId:0x%I64X, guildName:%s, logSummary:%s, accumulatedPrimaryScore:0x%I64X, accumulatedSecondaryScore:0x%I64X, isBlock:%d
+  653 0x00080798  .rdata   W  RankingDB::DeleteBlackList
+  654 0x000807D0  .rdata   W  RankingDB::InsertBlackList
+  655 0x00080810  .rdata   W  RankingDB::RetrieveRankingResultList
+  656 0x00080860  .rdata   W  RankingDB::LoadGuildRankingResultList
+  657 0x000808B0  .rdata   A  list<T> too long
+  658 0x000808C8  .rdata   W  rankinglist
+  659 0x000808E0  .rdata   A  hiccqCicshqsqqq;
+  660 0x000808F8  .rdata   W  RankingList.cpp
+  661 0x00080918  .rdata   W  RankingListMaker::HandleEvent
+  662 0x00080960  .rdata   W  [%s], %s; duration:%d, interval:%d
+  663 0x000809C8  .rdata   W  reward-data-count
+  664 0x000809F0  .rdata   W  reward-group-count
+  665 0x00080A18  .rdata   W  reward-data
+  666 0x00080A30  .rdata   W  reward-group-bottom
+  667 0x00080A60  .rdata   W  reward-group-top
+  668 0x00080A88  .rdata   W  reward-group-id
+  669 0x00080AA8  .rdata   W  record
+  670 0x00080AB8  .rdata   W  table
+  671 0x00080AC8  .rdata   W  rankingrewardgroup
+  672 0x00080AF0  .rdata   W  reward-group-top-20
+  673 0x00080B18  .rdata   W  reward-group-top-19
+  674 0x00080B40  .rdata   W  reward-group-top-18
+  675 0x00080B68  .rdata   W  reward-group-top-17
+  676 0x00080B90  .rdata   W  reward-group-top-16
+  677 0x00080BB8  .rdata   W  reward-group-top-15
+  678 0x00080BE0  .rdata   W  reward-group-top-14
+  679 0x00080C08  .rdata   W  reward-group-top-13
+  680 0x00080C30  .rdata   W  reward-group-top-12
+  681 0x00080C58  .rdata   W  reward-group-top-11
+  682 0x00080C80  .rdata   W  reward-group-top-10
+  683 0x00080CA8  .rdata   W  reward-group-top-9
+  684 0x00080CD0  .rdata   W  reward-group-top-8
+  685 0x00080CF8  .rdata   W  reward-group-top-7
+  686 0x00080D20  .rdata   W  reward-group-top-6
+  687 0x00080D48  .rdata   W  reward-group-top-5
+  688 0x00080D70  .rdata   W  reward-group-top-4
+  689 0x00080D98  .rdata   W  reward-group-top-3
+  690 0x00080DC0  .rdata   W  reward-group-top-2
+  691 0x00080DE8  .rdata   W  reward-group-top-1
+  692 0x00080E10  .rdata   W  reward-group-bottom-20
+  693 0x00080E40  .rdata   W  reward-group-bottom-19
+  694 0x00080E70  .rdata   W  reward-group-bottom-18
+  695 0x00080EA0  .rdata   W  reward-group-bottom-17
+  696 0x00080ED0  .rdata   W  reward-group-bottom-16
+  697 0x00080F00  .rdata   W  reward-group-bottom-15
+  698 0x00080F30  .rdata   W  reward-group-bottom-14
+  699 0x00080F60  .rdata   W  reward-group-bottom-13
+  700 0x00080F90  .rdata   W  reward-group-bottom-12
+  701 0x00080FC0  .rdata   W  reward-group-bottom-11
+  702 0x00080FF0  .rdata   W  reward-group-bottom-10
+  703 0x00081020  .rdata   W  reward-group-bottom-9
+  704 0x00081050  .rdata   W  reward-group-bottom-8
+  705 0x00081080  .rdata   W  reward-group-bottom-7
+  706 0x000810B0  .rdata   W  reward-group-bottom-6
+  707 0x000810E0  .rdata   W  reward-group-bottom-5
+  708 0x00081110  .rdata   W  reward-group-bottom-4
+  709 0x00081140  .rdata   W  reward-group-bottom-3
+  710 0x00081170  .rdata   W  reward-group-bottom-2
+  711 0x000811A0  .rdata   W  reward-group-bottom-1
+  712 0x000811D0  .rdata   W  reward-data-20
+  713 0x000811F0  .rdata   W  reward-data-19
+  714 0x00081210  .rdata   W  reward-data-18
+  715 0x00081230  .rdata   W  reward-data-17
+  716 0x00081250  .rdata   W  reward-data-16
+  717 0x00081270  .rdata   W  reward-data-15
+  718 0x00081290  .rdata   W  reward-data-14
+  719 0x000812B0  .rdata   W  reward-data-13
+  720 0x000812D0  .rdata   W  reward-data-12
+  721 0x000812F0  .rdata   W  reward-data-11
+  722 0x00081310  .rdata   W  reward-data-10
+  723 0x00081330  .rdata   W  reward-data-9
+  724 0x00081350  .rdata   W  reward-data-8
+  725 0x00081370  .rdata   W  reward-data-7
+  726 0x00081390  .rdata   W  reward-data-6
+  727 0x000813B0  .rdata   W  reward-data-5
+  728 0x000813D0  .rdata   W  reward-data-4
+  729 0x000813F0  .rdata   W  reward-data-3
+  730 0x00081410  .rdata   W  reward-data-2
+  731 0x00081430  .rdata   W  reward-data-1
+  732 0x00081450  .rdata   W  rankingreward
+  733 0x00081470  .rdata   W  season-manager
+  734 0x00081490  .rdata   W  RankingSeason.cpp
+  735 0x000814C0  .rdata   W  RankingSeasonManager::AddActivatedSeason
+  736 0x00081520  .rdata   W  [%s], %s; null seasoninfo parameter
+  737 0x00081570  .rdata   W  [%s], %s; failed to alloc RankingSeasonInfo
+  738 0x000815D0  .rdata   W  [%s], %s; ok; rankingSeasonNumber:%d, rankingSeasonName:%s, seasonContentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, rankingMinimumPrimaryScore:%I64d, seasonState:%d, startTime:%04d-%02d-%02d %02d:%02d:%02d, endTime:%04d-%02d-%02d %02d:%02d:%02d, resultExpirationTime:%04d-%02d-%02d %02d:%02d:%02d, seasonStateModificationTime:%04d-%02d-%02d %02d:%02d:%02d, registrationTime:%04d-%02d-%02d %02d:%02d:%02d
+  739 0x00081920  .rdata   W  [%s], %s; fail; already exists, rankingSeasonNumber:%d, rankingSeasonName:%s, seasonContentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, rankingMinimumPrimaryScore:%I64d, seasonState:%d, startTime:%04d-%02d-%02d %02d:%02d:%02d, endTime:%04d-%02d-%02d %02d:%02d:%02d, resultExpirationTime:%04d-%02d-%02d %02d:%02d:%02d, seasonStateModificationTime:%04d-%02d-%02d %02d:%02d:%02d, registrationTime:%04d-%02d-%02d %02d:%02d:%02d
+  740 0x00081C90  .rdata   W  [%s], %s; add activated season contents type list fail; rankingSeasonNumber:%d, rankingSeasonName:%s, seasonContentsType:%d, seasonContentsScheduleNumber:%d, playerType:%d, rankingMinimumPrimaryScore:%I64d, seasonState:%d, startTime:%04d-%02d-%02d %02d:%02d:%02d, endTime:%04d-%02d-%02d %02d:%02d:%02d, resultExpirationTime:%04d-%02d-%02d %02d:%02d:%02d, seasonStateModificationTime:%04d-%02d-%02d %02d:%02d:%02d, registrationTime:%04d-%02d-%02d %02d:%02d:%02d
+  741 0x00082030  .rdata   W  RankingSeasonManager::AddResultSeason
+  742 0x00082080  .rdata   W  RankingSeasonManager::AddResultSchedule
+  743 0x000820D0  .rdata   W  [%s], %s; null resultSchedule parameter
+  744 0x00082120  .rdata   W  [%s], %s; failed to alloc RankingSeasonResultScheduleInfo
+  745 0x000821A0  .rdata   W  [%s], %s; ok; isActivatedSeason:%d, rankingSeasonNumber:%d, rankingResultScheduleNumber:%d, scheduelName:%s, rankingResultRewardGroupId:%d, isFinalityResult:%s, rankingResultDetermineTime:%04d-%02d-%02d %02d:%02d:%02d, rankingResultExpirationTime:%04d-%02d-%02d %02d:%02d:%02d
+  746 0x000823CC  .rdata   A  hCcc;
+  747 0x000823E0  .rdata   W  RankingSeasonManager::FetchCurrentSeasonContentsList
+  748 0x00082450  .rdata   W  == CRASH == [%s], %s; fail to fetch current season contents list; invalid activated season info, 
+  749 0x00082520  .rdata   W  [%s], %s; packet compose fail, 
+  750 0x00082560  .rdata   W  RankingSeasonManager::pushTaskBaseTime
+  751 0x000825B0  .rdata   W  [%s], %s; failed to insert task base time list, taskBaseTime:0x%I64X
+  752 0x00082640  .rdata   W  [%s], %s; ok, taskBaseTime:0x%I64X
+  753 0x00082690  .rdata   W  RankingSeasonManager::ResumeAccumulateSeasonScore
+  754 0x00082700  .rdata   W  [%s], %s; accumulate season interim score, dbRetValue:%d, taskBaseTime:0x%I64X
+  755 0x000827A0  .rdata   W  RankingSeasonManager::checkLastAccumulateSeasonScoreTask
+  756 0x00082820  .rdata   W  [%s], %s; failed to load last accumulate season score task time, dbRetValue:%d
+  757 0x000828C0  .rdata   W  disconnect
+  758 0x000828D8  .rdata   W  lose
+  759 0x000828E8  .rdata   W  draw
+  760 0x00082900  .rdata   W  island-of-outlaws-best-record
+  761 0x00082940  .rdata   W  guild-combat
+  762 0x00082960  .rdata   W  party-battle-capture-the-flag
+  763 0x000829A0  .rdata   W  infinite-tower-best-record
+  764 0x000829D8  .rdata   W  mushin-tower-best-record
+  765 0x00082A10  .rdata   W  party-battle-occupation-war
+  766 0x00082A48  .rdata   W  duel-tag-match-3vs3
+  767 0x00082A70  .rdata   W  duel-death-match-3vs3
+  768 0x00082AA0  .rdata   W  duel-death-match-1vs1
+  769 0x00082AD0  .rdata   W  invalid
+  770 0x00082AE0  .rdata   W  season-contents
+  771 0x00082B00  .rdata   W  skiplist
+  772 0x00082B20  .rdata   W  [%s], Init; invalid SkipListEx constructor input parameter, skip-list-ex-node-pool is null
+  773 0x00082BD8  .rdata   W  SkipListEx.cpp
+  774 0x00082C00  .rdata   W  [%s], Init; SkipListEx constructor input parameters are not valid, skip-list-index:%d
+  775 0x00082CB0  .rdata   W  [%s], Init; creating head node failed, skip-list-index:%d
+  776 0x00082D30  .rdata   W  [%s], InsertNode; skiplist headnode is null; must initialize SkipListEx first, skip-list-index:%d, size:%d, current-level:%d
+  777 0x00082E30  .rdata   W  [%s], InsertNode; inserting node is NULL, skip-list-index:%d
+  778 0x00082EB0  .rdata   W  [%s], InsertNode; inserting node does not belong to this skip-list, skip-list-index:%d, node-index:%d
+  779 0x00082F80  .rdata   W  [%s], InsertNode; key already exists, skip-list-index:%d, key:0x%016I64X %016I64X %016I64X
+  780 0x00083040  .rdata   W  [%s], InsertNode; level is out of bound, skip-list-index:%d, level:%d
+  781 0x000830D0  .rdata   W  [%s], RemoveNode; skiplist headnode is null; must initialize SkipListEx first, skip-list-index:%d
+  782 0x000831A0  .rdata   W  [%s], RemoveNode; removing node is null, skip-list-index:%d
+  783 0x00083220  .rdata   W  [%s], RemoveNode; removing node does not belong to this skip-list, skip-list-index:%d, node-index:%d
+  784 0x000832F0  .rdata   W  [%s], RemoveNode; removing node level is out of bound, skip-list-index:%d, level:%d
+  785 0x000833A0  .rdata   W  [%s], RemoveNode; removing node leve is higher than skip-list current-level, skip-list-current-level:%d, level:%d
+  786 0x00083490  .rdata   W  [%s], RemoveNode; removing node has null prev-node, skip-list-index:%d, level:%d
+  787 0x00083540  .rdata   W  [%s], SearchNode; skiplist headnode is null; must initialize SkipListEx first, skip-list-index:%d
+  788 0x00083610  .rdata   W  [%s], FindRanker; skiplist headnode is null; must initialize SkipListEx first, skip-list-index:%d
+  789 0x000836E0  .rdata   W  [%s], FindRanker; invalid parameter, skip-list-index:%d, rank:%d, current-list-size:%d
+  790 0x00083790  .rdata   W  [%s], FindRanker; node at given rank does not exist, skip-list-index:%d, size:%d, rank:%d
+  791 0x00083850  .rdata   W  [%s], GetTail; invalid tail node; fwd-node is not NULL, skip-list-index:%d, current-size:%d, key:0x%016I64X %016I64X %016I64X, value:0x%p, index : %d
+  792 0x00083980  .rdata   W  SkipListExManager.cpp
+  793 0x000839B0  .rdata   W  [%s], Init;  SkipListExManager Init input parameters are not valid, max-level:%d, prob:%d, max-node-count:%d, max-index:%d, error-code:%d
+  794 0x00083AD0  .rdata   W  [%s], Init; SkipListExNodePool memory allocation failed, error-code:%d
+  795 0x00083B60  .rdata   W  [%s], Init; SkipListExNodePool initialization failed, error-code:%d
+  796 0x00083BF0  .rdata   W  [%s], Init; SkipListEx memory allocation failed, error-code:%d
+  797 0x00083C70  .rdata   W  [%s], Init; SkipListEx initialization failed, error-code:%d
+  798 0x00083CF0  .rdata   W  [%s], Insert; skip-list-ex-manager is not initialized, error-code:%d
+  799 0x00083D80  .rdata   W  [%s], Insert; invalid input, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  800 0x00083E50  .rdata   W  [%s], Insert; create node failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  801 0x00083F20  .rdata   W  [%s], Insert; insert node failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  802 0x00084020  .rdata   W  [%s], Remove; skip-list-ex-manager is not initialized, error-code:%d
+  803 0x000840B0  .rdata   W  [%s], Remove; invalid input, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  804 0x00084180  .rdata   W  [%s], Update; skip-list-ex-manager is not initialized, error-code:%d
+  805 0x00084210  .rdata   W  [%s], Update; invalid input, old-key:0x%016I64X %016I64X %016I64X, new-key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  806 0x00084330  .rdata   W  [%s], Update; complete-search-node failed, old-key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  807 0x00084420  .rdata   W  [%s], Update; allocating node failed, old-key:0x%016I64X %016I64X %016I64X, new-key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  808 0x00084550  .rdata   W  [%s], Update; insert node failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  809 0x00084650  .rdata   W  [%s], Search; skip-list-ex-manager is not initialized, error-code:%d
+  810 0x000846E0  .rdata   W  [%s], Search; invalid input, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, error-code:%d
+  811 0x000847B0  .rdata   W  [%s], Search; SearchNode failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  812 0x000848B0  .rdata   W  [%s], LookUp; skip-list-ex-manager is not initialized, error-code:%d
+  813 0x00084940  .rdata   W  [%s], LookUp; input is not valid, skip-list-index:%d, start-rank:%d, count:%d, error-code:%d
+  814 0x00084A00  .rdata   W  [%s], LookUp; ranker is not found, skip-list-index:%d, start-rank:%d, count:%d, error-code:%d
+  815 0x00084AC0  .rdata   W  [%s], GetSize; input is not valid, skip-list-index:%d
+  816 0x00084B30  .rdata   W  [%s], GetSize; skip-list-ex is null, skip-list-index:%d
+  817 0x00084BA0  .rdata   W  [%s], isInitialized; skip-list-ex-manager is not initiazlied properly, max-level:%d, prob:%d, max-node-count:%d, max-index:%d, error-code:%d
+  818 0x00084CC0  .rdata   W  [%s], isInitialized; skip-list-ex-node-pool is NULL, error-code:%d
+  819 0x00084D50  .rdata   W  [%s], isInitialized; skip-list-ex is NULL, skip-list-index:%d, error-code:%d
+  820 0x00084DF0  .rdata   W  [%s], insertNode; tail-node is null when skip-list-ex-size is not 0, skip-list-index:%d, size:%d
+  821 0x00084EC0  .rdata   W  [%s], insertNode; RemoveNode on tail-node failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  822 0x00084FE0  .rdata   W  [%s], insertNode; InsertNode failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  823 0x000850E0  .rdata   W  [%s], completeSearchNode; SearchNode failed, key:0x%016I64X %016I64X %016I64X, value:0x%p, index:%d, skip-list-index:%d, error-code:%d
+  824 0x000851F0  .rdata   W  [%s], completeRemoveNode; removing-node is null
+  825 0x00085250  .rdata   W  [%s], GetSpan; skip-list-type is out of bound, skip-list-type:%d, level:%d
+  826 0x000852E8  .rdata   W  SkipListExNode.cpp
+  827 0x00085310  .rdata   W  [%s], GetSpan: invalid level, skip-list-type:%d, level:%d
+  828 0x00085390  .rdata   W  [%s], SetSpan; skip-list-type is out of bound, skip-list-type:%d, level:%d, span:%d
+  829 0x00085440  .rdata   W  [%s], SetSpan; invalid level, skip-list-type:%d, level:%d, span:%d
+  830 0x000854D0  .rdata   W  [%s], SetSpan; invalid span, skip-list-type:%d, level:%d, span:%d
+  831 0x00085560  .rdata   W  [%s], GetFwdNode; skip-list-type is out of bound, skip-list-type:%d, level:%d
+  832 0x00085600  .rdata   W  [%s], GetFwdNode: invalid level, skip-list-type:%d, level:%d
+  833 0x00085680  .rdata   W  [%s], SetFwdNode; skip-list-type is out of bound, skip-list-type:%d, level:%d
+  834 0x00085720  .rdata   W  [%s], SetFwdNode; invalid level, skip-list-type:%d, level:%d
+  835 0x000857A0  .rdata   W  [%s], GetBwdNode; skip-list-type is out of bound, skip-list-type:%d, level:%d
+  836 0x00085840  .rdata   W  [%s], GetBwdNode: invalid level, skip-list-type:%d, level:%d
+  837 0x000858C0  .rdata   W  [%s], SetBwdNode; skip-list-type is out of bound, skip-list-type:%d, level:%d
+  838 0x00085960  .rdata   W  [%s], SetBwdNode; invalid level, skip-list-type:%d, level:%d
+  839 0x000859E8  .rdata   W  SkipListExNodePool.cpp
+  840 0x00085A20  .rdata   W  [%s], Init; SkipListExNodePool constructor input parameters are not valid, max-level:%d, prob:%d, max-node-count:%d, max-index:%d
+  841 0x00085B30  .rdata   W  [%s], Init; memory allocation failed, level:%d
+  842 0x00085B90  .rdata   W  [%s], Init; invalid level, level:%d
+  843 0x00085BE0  .rdata   W  [%s], AllocNode; invalid level, level:%d, max-level:%d
+  844 0x00085C50  .rdata   W  [%s], Deallocate; deallocatingNode is NULL
+  845 0x00085CB0  .rdata   W  [%s], Deallocate; invalid level, level:%d
+  846 0x00085D08  .rdata   W  equip-pet-2
+  847 0x00085D20  .rdata   W  equip-pet-1
+  848 0x00085D38  .rdata   W  equip-weapon-gem
+  849 0x00085D60  .rdata   W  equip-body-attach
+  850 0x00085D88  .rdata   W  equip-head
+  851 0x00085DA0  .rdata   W  equip-eye
+  852 0x00085DB8  .rdata   W  equip-ear
+  853 0x00085DD0  .rdata   W  equip-body-guild-id
+  854 0x00085DF8  .rdata   W  equip-body
+  855 0x00085E10  .rdata   W  equip-hand-alt
+  856 0x00085E30  .rdata   W  equip-hand-appearance-item-level
+  857 0x00085E78  .rdata   W  equip-hand-appearance-item
+  858 0x00085EB0  .rdata   W  equip-hand-level
+  859 0x00085ED8  .rdata   W  equip-hand
+  860 0x00085EF0  .rdata   W  debug-invisible
+  861 0x00085F10  .rdata   W  debug-invincible
+  862 0x00085F38  .rdata   W  back-bounce
+  863 0x00085F50  .rdata   W  front-bounce
+  864 0x00085F70  .rdata   W  back-perfect-parry
+  865 0x00085F98  .rdata   W  front-perfect-parry
+  866 0x00085FC0  .rdata   W  block-perfect-parry
+  867 0x00085FE8  .rdata   W  block-parry
+  868 0x00086000  .rdata   W  block-bounce
+  869 0x00086020  .rdata   W  block-dodge
+  870 0x00086038  .rdata   W  immune-casting-delay
+  871 0x00086068  .rdata   W  exception-hostile-target
+  872 0x000860A0  .rdata   W  exception-detect
+  873 0x000860C8  .rdata   W  exception-target
+  874 0x000860F0  .rdata   W  immune-debuff
+  875 0x00086110  .rdata   W  immune-damage
+  876 0x00086130  .rdata   W  block-force-skill
+  877 0x00086158  .rdata   W  block-physical-skill
+  878 0x00086188  .rdata   W  block-skill
+  879 0x000861A0  .rdata   W  block-move
+  880 0x000861B8  .rdata   W  invisible
+  881 0x000861D0  .rdata   W  attack-attribute-void-base-percent
+  882 0x00086220  .rdata   W  attack-attribute-void-value-equip
+  883 0x00086268  .rdata   W  attack-attribute-void-value
+  884 0x000862A0  .rdata   W  attack-attribute-lightning-base-percent
+  885 0x000862F0  .rdata   W  attack-attribute-lightning-value-equip
+  886 0x00086340  .rdata   W  attack-attribute-lightning-value
+  887 0x00086390  .rdata   W  attack-attribute-earth-base-percent
+  888 0x000863E0  .rdata   W  attack-attribute-earth-value-equip
+  889 0x00086428  .rdata   W  attack-attribute-earth-value
+  890 0x00086470  .rdata   W  attack-attribute-wind-base-percent
+  891 0x000864C0  .rdata   W  attack-attribute-wind-value-equip
+  892 0x00086508  .rdata   W  attack-attribute-wind-value
+  893 0x00086540  .rdata   W  attack-attribute-ice-base-percent
+  894 0x00086590  .rdata   W  attack-attribute-ice-value-equip
+  895 0x000865D8  .rdata   W  attack-attribute-ice-value
+  896 0x00086610  .rdata   W  attack-attribute-fire-base-percent
+  897 0x00086660  .rdata   W  attack-attribute-fire-value-equip
+  898 0x000866A8  .rdata   W  attack-attribute-fire-value
+  899 0x000866E0  .rdata   W  additional-faction-score-max-percent
+  900 0x00086730  .rdata   W  additional-mastery-exp-percent-by-kill
+  901 0x00086780  .rdata   W  additional-mastery-exp-diff-by-kill
+  902 0x000867C8  .rdata   W  additional-exp-percent-by-kill
+  903 0x00086808  .rdata   W  additional-exp-diff-by-kill
+  904 0x00086840  .rdata   W  hate-power-equip-value
+  905 0x00086870  .rdata   W  hate-power-creature-value
+  906 0x000868A8  .rdata   W  hate-base-percent
+  907 0x000868D0  .rdata   W  abnormal-defend-power-value
+  908 0x00086908  .rdata   W  abnormal-defend-base-percent
+  909 0x00086950  .rdata   W  abnormal-attack-power-value-equip
+  910 0x00086998  .rdata   W  abnormal-attack-power-value
+  911 0x000869D0  .rdata   W  abnormal-attack-base-percent
+  912 0x00086A10  .rdata   W  aoe-defend-power-value
+  913 0x00086A40  .rdata   W  aoe-defend-base-percent
+  914 0x00086A70  .rdata   W  heal-power-diff
+  915 0x00086A90  .rdata   W  heal-power-value
+  916 0x00086AB8  .rdata   W  heal-power-base-percent
+  917 0x00086AE8  .rdata   W  job-ability-2
+  918 0x00086B08  .rdata   W  job-ability-1
+  919 0x00086B28  .rdata   W  defend-counter-reduce-percent
+  920 0x00086B70  .rdata   W  defend-perfect-parry-reduce-percent
+  921 0x00086BB8  .rdata   W  attack-concentrate-value-equip
+  922 0x00086BF8  .rdata   W  attack-concentrate-value
+  923 0x00086C30  .rdata   W  cast-duration-value
+  924 0x00086C58  .rdata   W  cast-duration-base-percent
+  925 0x00086C90  .rdata   W  defend-stiff-duration-value
+  926 0x00086CD0  .rdata   W  defend-stiff-duration-base-percent
+  927 0x00086D18  .rdata   W  attack-stiff-duration-value
+  928 0x00086D50  .rdata   W  attack-stiff-duration-base-percent
+  929 0x00086D98  .rdata   W  defend-miss-base-percent
+  930 0x00086DD0  .rdata   W  defend-damage-modify-diff
+  931 0x00086E08  .rdata   W  defend-damage-modify-percent
+  932 0x00086E48  .rdata   W  attack-damage-modify-diff
+  933 0x00086E80  .rdata   W  attack-damage-modify-percent
+  934 0x00086EC0  .rdata   W  soul-defend-damage-reduce-percent
+  935 0x00086F10  .rdata   W  defend-force-damage-reduce-percent
+  936 0x00086F60  .rdata   W  defend-physical-damage-reduce-percent
+  937 0x00086FB0  .rdata   W  defend-resist-power-equip-value
+  938 0x00086FF0  .rdata   W  defend-resist-power-creature-value
+  939 0x00087038  .rdata   W  soul-defend-power-equip-value
+  940 0x00087078  .rdata   W  defend-power-equip-value
+  941 0x000870B0  .rdata   W  defend-power-creature-value
+  942 0x000870E8  .rdata   W  soul-attack-power-equip-max
+  943 0x00087120  .rdata   W  soul-attack-power-equip-min
+  944 0x00087158  .rdata   W  attack-power-equip-max
+  945 0x00087188  .rdata   W  attack-power-equip-min
+  946 0x000871B8  .rdata   W  attack-power-creature-max
+  947 0x000871F0  .rdata   W  attack-power-creature-min
+  948 0x00087228  .rdata   W  defend-immune-base-percent
+  949 0x00087260  .rdata   W  defend-perfect-parry-base-percent
+  950 0x000872A8  .rdata   W  defend-parry-reduce-diff
+  951 0x000872E0  .rdata   W  defend-parry-reduce-percent
+  952 0x00087318  .rdata   W  defend-parry-value-equip
+  953 0x00087350  .rdata   W  defend-parry-value
+  954 0x00087378  .rdata   W  defend-parry-base-percent
+  955 0x000873B0  .rdata   W  defend-dodge-value-equip
+  956 0x000873E8  .rdata   W  defend-dodge-value
+  957 0x00087410  .rdata   W  defend-dodge-base-percent
+  958 0x00087448  .rdata   W  defend-bounce-percent
+  959 0x00087478  .rdata   W  defend-critical-value-equip
+  960 0x000874B0  .rdata   W  defend-critical-value
+  961 0x000874E0  .rdata   W  defend-critical-damage-percent
+  962 0x00087520  .rdata   W  defend-critical-base-percent
+  963 0x00087560  .rdata   W  attack-critical-damage-value-equip
+  964 0x000875A8  .rdata   W  attack-critical-damage-value
+  965 0x000875E8  .rdata   W  attack-critical-value-equip
+  966 0x00087620  .rdata   W  attack-critical-value
+  967 0x00087650  .rdata   W  attack-critical-damage-percent
+  968 0x00087690  .rdata   W  attack-critical-base-percent
+  969 0x000876D0  .rdata   W  attack-pierce-value-equip
+  970 0x00087708  .rdata   W  attack-pierce-value
+  971 0x00087730  .rdata   W  attack-parry-pierce-percent
+  972 0x00087768  .rdata   W  attack-pierce-base-percent
+  973 0x000877A0  .rdata   W  attack-hit-value-equip
+  974 0x000877D0  .rdata   W  attack-hit-value
+  975 0x000877F8  .rdata   W  attack-hit-base-percent
+  976 0x00087828  .rdata   W  hp-regen-combat-equip
+  977 0x00087858  .rdata   W  hp-regen-combat
+  978 0x00087878  .rdata   W  hp-regen-equip
+  979 0x00087898  .rdata   W  hp-regen
+  980 0x000878B0  .rdata   W  modify-cast-speed-percent
+  981 0x000878E8  .rdata   W  speed
+  982 0x000878F8  .rdata   W  max-sp
+  983 0x00087908  .rdata   W  max-hp-equip
+  984 0x00087928  .rdata   W  max-hp
+  985 0x00087938  .rdata   W  detect-hiding
+  986 0x00087958  .rdata   W  ghost
+  987 0x00087968  .rdata   W  npc-talkable
+  988 0x00087988  .rdata   W  npc-interactive
+  989 0x000879A8  .rdata   W  immune-breaker-disable
+  990 0x000879D8  .rdata   W  casting
+  991 0x000879E8  .rdata   W  attackable
+  992 0x00087A00  .rdata   W  convoy
+  993 0x00087A10  .rdata   W  falling
+  994 0x00087A20  .rdata   W  combat-mode
+  995 0x00087A38  .rdata   W  bound-raid-dungeon-id-4
+  996 0x00087A68  .rdata   W  bound-raid-dungeon-id-3
+  997 0x00087A98  .rdata   W  bound-raid-dungeon-id-2
+  998 0x00087AC8  .rdata   W  bound-raid-dungeon-id-1
+  999 0x00087AF8  .rdata   W  skill-score
+ 1000 0x00087B10  .rdata   W  heart-count
+ 1001 0x00087B28  .rdata   W  instant-heart-count
+ 1002 0x00087B50  .rdata   W  shop-sale-count
+ 1003 0x00087B70  .rdata   W  logout-time
+ 1004 0x00087B88  .rdata   W  grade-broadcast-benefit-8
+ 1005 0x00087BC0  .rdata   W  grade-broadcast-benefit-7
+ 1006 0x00087BF8  .rdata   W  grade-broadcast-benefit-6
+ 1007 0x00087C30  .rdata   W  grade-broadcast-benefit-5
+ 1008 0x00087C68  .rdata   W  grade-broadcast-benefit-4
+ 1009 0x00087CA0  .rdata   W  grade-broadcast-benefit-3
+ 1010 0x00087CD8  .rdata   W  grade-broadcast-benefit-2
+ 1011 0x00087D10  .rdata   W  grade-broadcast-benefit-1
+ 1012 0x00087D48  .rdata   W  grade-level
+ 1013 0x00087D60  .rdata   W  gm-mode
+ 1014 0x00087D70  .rdata   W  pve-exp
+ 1015 0x00087D80  .rdata   W  duel-grade-type
+ 1016 0x00087DA0  .rdata   W  duel-grade
+ 1017 0x00087DB8  .rdata   W  party-battle-point
+ 1018 0x00087DE0  .rdata   W  duel-point
+ 1019 0x00087DF8  .rdata   W  combat-side
+ 1020 0x00087E10  .rdata   W  faction-killed-count
+ 1021 0x00087E40  .rdata   W  faction-score
+ 1022 0x00087E60  .rdata   W  immune-breaker-count
+ 1023 0x00087E90  .rdata   W  immune-breaker-attribute
+ 1024 0x00087EC8  .rdata   W  style-score
+ 1025 0x00087EE0  .rdata   W  survey
+ 1026 0x00087EF0  .rdata   W  gathering-2-exp
+ 1027 0x00087F10  .rdata   W  gathering-1-exp
+ 1028 0x00087F30  .rdata   W  production-2-exp
+ 1029 0x00087F58  .rdata   W  production-1-exp
+ 1030 0x00087F80  .rdata   W  gathering-2
+ 1031 0x00087F98  .rdata   W  gathering-1
+ 1032 0x00087FB0  .rdata   W  production-2
+ 1033 0x00087FD0  .rdata   W  production-1
+ 1034 0x00087FF0  .rdata   W  builder-right
+ 1035 0x00088010  .rdata   W  wardrobe-size
+ 1036 0x00088030  .rdata   W  depository-size
+ 1037 0x00088050  .rdata   W  inventory-size
+ 1038 0x00088070  .rdata   W  combat-duration
+ 1039 0x00088090  .rdata   W  enter-world-duration
+ 1040 0x000880C0  .rdata   W  top-contribution-group-id
+ 1041 0x000880F8  .rdata   W  convoy-id
+ 1042 0x00088110  .rdata   W  summoned
+ 1043 0x00088128  .rdata   W  soul-mask-id
+ 1044 0x00088148  .rdata   W  field-item
+ 1045 0x00088160  .rdata   W  effect-flag-2
+ 1046 0x00088180  .rdata   W  effect-flag
+ 1047 0x00088198  .rdata   W  immune-effect-attribute-2
+ 1048 0x000881D0  .rdata   W  immune-effect-attribute
+ 1049 0x00088200  .rdata   W  effect-attribute-2
+ 1050 0x00088228  .rdata   W  effect-attribute
+ 1051 0x00088250  .rdata   W  additional-hp
+ 1052 0x00088270  .rdata   W  action-target
+ 1053 0x00088290  .rdata   W  action-type
+ 1054 0x000882A8  .rdata   W  target
+ 1055 0x000882B8  .rdata   W  link-stage
+ 1056 0x000882D0  .rdata   W  link-state
+ 1057 0x000882E8  .rdata   W  link-type
+ 1058 0x00088300  .rdata   W  link-target
+ 1059 0x00088318  .rdata   W  stance
+ 1060 0x00088330  .rdata   W  ability-achievement-step
+ 1061 0x00088368  .rdata   W  ability-achievement-id
+ 1062 0x00088398  .rdata   W  achievement-step
+ 1063 0x000883C0  .rdata   W  achievement-id
+ 1064 0x000883E0  .rdata   W  faction-reputation
+ 1065 0x00088408  .rdata   W  activated-faction
+ 1066 0x00088430  .rdata   W  guild-id
+ 1067 0x00088448  .rdata   W  faction2
+ 1068 0x00088460  .rdata   W  faction
+ 1069 0x00088470  .rdata   W  money-diff
+ 1070 0x00088488  .rdata   W  money
+ 1071 0x000884A0  .rdata   W  mastery-penalty-exp
+ 1072 0x000884C8  .rdata   W  mastery-exp
+ 1073 0x000884E0  .rdata   W  mastery-level
+ 1074 0x00088500  .rdata   W  exp-boost
+ 1075 0x00088520  .rdata   W  level
+ 1076 0x00088548  .rdata   W  geo-zone
+ 1077 0x00088560  .rdata   W  name
+ 1078 0x00088570  .rdata   W  appearance92
+ 1079 0x00088590  .rdata   W  appearance91
+ 1080 0x000885B0  .rdata   W  appearance90
+ 1081 0x000885D0  .rdata   W  appearance89
+ 1082 0x000885F0  .rdata   W  appearance88
+ 1083 0x00088610  .rdata   W  appearance87
+ 1084 0x00088630  .rdata   W  appearance86
+ 1085 0x00088650  .rdata   W  appearance85
+ 1086 0x00088670  .rdata   W  appearance84
+ 1087 0x00088690  .rdata   W  appearance83
+ 1088 0x000886B0  .rdata   W  appearance82
+ 1089 0x000886D0  .rdata   W  appearance81
+ 1090 0x000886F0  .rdata   W  appearance80
+ 1091 0x00088710  .rdata   W  appearance79
+ 1092 0x00088730  .rdata   W  appearance78
+ 1093 0x00088750  .rdata   W  appearance77
+ 1094 0x00088770  .rdata   W  appearance76
+ 1095 0x00088790  .rdata   W  appearance75
+ 1096 0x000887B0  .rdata   W  appearance74
+ 1097 0x000887D0  .rdata   W  appearance73
+ 1098 0x000887F0  .rdata   W  appearance72
+ 1099 0x00088810  .rdata   W  appearance71
+ 1100 0x00088830  .rdata   W  appearance70
+ 1101 0x00088850  .rdata   W  appearance69
+ 1102 0x00088870  .rdata   W  appearance68
+ 1103 0x00088890  .rdata   W  appearance67
+ 1104 0x000888B0  .rdata   W  appearance66
+ 1105 0x000888D0  .rdata   W  appearance65
+ 1106 0x000888F0  .rdata   W  appearance64
+ 1107 0x00088910  .rdata   W  appearance63
+ 1108 0x00088930  .rdata   W  appearance62
+ 1109 0x00088950  .rdata   W  appearance61
+ 1110 0x00088970  .rdata   W  appearance60
+ 1111 0x00088990  .rdata   W  appearance59
+ 1112 0x000889B0  .rdata   W  appearance58
+ 1113 0x000889D0  .rdata   W  appearance57
+ 1114 0x000889F0  .rdata   W  appearance56
+ 1115 0x00088A10  .rdata   W  appearance55
+ 1116 0x00088A30  .rdata   W  appearance54
+ 1117 0x00088A50  .rdata   W  appearance53
+ 1118 0x00088A70  .rdata   W  appearance52
+ 1119 0x00088A90  .rdata   W  appearance51
+ 1120 0x00088AB0  .rdata   W  appearance50
+ 1121 0x00088AD0  .rdata   W  appearance49
+ 1122 0x00088AF0  .rdata   W  appearance48
+ 1123 0x00088B10  .rdata   W  appearance47
+ 1124 0x00088B30  .rdata   W  appearance46
+ 1125 0x00088B50  .rdata   W  appearance45
+ 1126 0x00088B70  .rdata   W  appearance44
+ 1127 0x00088B90  .rdata   W  appearance43
+ 1128 0x00088BB0  .rdata   W  appearance42
+ 1129 0x00088BD0  .rdata   W  appearance41
+ 1130 0x00088BF0  .rdata   W  appearance40
+ 1131 0x00088C10  .rdata   W  appearance39
+ 1132 0x00088C30  .rdata   W  appearance38
+ 1133 0x00088C50  .rdata   W  appearance37
+ 1134 0x00088C70  .rdata   W  appearance36
+ 1135 0x00088C90  .rdata   W  appearance35
+ 1136 0x00088CB0  .rdata   W  appearance34
+ 1137 0x00088CD0  .rdata   W  appearance33
+ 1138 0x00088CF0  .rdata   W  appearance32
+ 1139 0x00088D10  .rdata   W  appearance31
+ 1140 0x00088D30  .rdata   W  appearance30
+ 1141 0x00088D50  .rdata   W  appearance29
+ 1142 0x00088D70  .rdata   W  appearance28
+ 1143 0x00088D90  .rdata   W  appearance27
+ 1144 0x00088DB0  .rdata   W  appearance26
+ 1145 0x00088DD0  .rdata   W  appearance25
+ 1146 0x00088DF0  .rdata   W  appearance24
+ 1147 0x00088E10  .rdata   W  appearance23
+ 1148 0x00088E30  .rdata   W  appearance22
+ 1149 0x00088E50  .rdata   W  appearance21
+ 1150 0x00088E70  .rdata   W  appearance20
+ 1151 0x00088E90  .rdata   W  appearance19
+ 1152 0x00088EB0  .rdata   W  appearance18
+ 1153 0x00088ED0  .rdata   W  appearance17
+ 1154 0x00088EF0  .rdata   W  appearance16
+ 1155 0x00088F10  .rdata   W  appearance15
+ 1156 0x00088F30  .rdata   W  appearance14
+ 1157 0x00088F50  .rdata   W  appearance13
+ 1158 0x00088F70  .rdata   W  appearance12
+ 1159 0x00088F90  .rdata   W  appearance11
+ 1160 0x00088FB0  .rdata   W  appearance10
+ 1161 0x00088FD0  .rdata   W  appearance9
+ 1162 0x00088FE8  .rdata   W  appearance8
+ 1163 0x00089000  .rdata   W  appearance7
+ 1164 0x00089018  .rdata   W  appearance6
+ 1165 0x00089030  .rdata   W  appearance5
+ 1166 0x00089048  .rdata   W  appearance4
+ 1167 0x00089060  .rdata   W  appearance3
+ 1168 0x00089078  .rdata   W  appearance2
+ 1169 0x00089090  .rdata   W  appearance1
+ 1170 0x000890B8  .rdata   W  race
+ 1171 0x000890C8  .rdata   W  world-id
+ 1172 0x000890E0  .rdata   W  creature_field_none
+ 1173 0x00089108  .rdata   W  team
+ 1174 0x00089118  .rdata   W  solo
+ 1175 0x00089128  .rdata   W  neutral
+ 1176 0x00089138  .rdata   W  beta
+ 1177 0x00089148  .rdata   W  alpha
+ 1178 0x00089158  .rdata   W  gm-hide
+ 1179 0x00089168  .rdata   W  gm-show
+ 1180 0x00089178  .rdata   W  restoration
+ 1181 0x00089190  .rdata   W  exhaustion
+ 1182 0x000891A8  .rdata   W  dead
+ 1183 0x000891B8  .rdata   W  not-dead
+ 1184 0x000891D0  .rdata   W  manipulate
+ 1185 0x000891E8  .rdata   W  pc-social
+ 1186 0x00089200  .rdata   W  first-attacker
+ 1187 0x00089220  .rdata   W  picking
+ 1188 0x00089230  .rdata   W  help-restoration
+ 1189 0x00089258  .rdata   W  none
+ 1190 0x0008928E  .rdata   W  -command-1
+ 1191 0x000892AE  .rdata   W  -follow
+ 1192 0x000893B8  .rdata   W  stance-none
+ 1193 0x000893D6  .rdata   W  -controller
+ 1194 0x000893F6  .rdata   W  -defender
+ 1195 0x00089416  .rdata   W  -striker
+ 1196 0x00089438  .rdata   W  pc-max
+ 1197 0x00089498  .rdata   W  job-none
+ 1198 0x000894B8  .rdata   W  sex-none
+ 1199 0x00089538  .rdata   W  race-none
+ 1200 0x00089550  .rdata   W  [manage], handle hello fail; decompose fail, session-id:0x%I64X, mgt-wid:%d, packet-version:%d
+ 1201 0x00089610  .rdata   W  ManagePacketHandler.cpp
+ 1202 0x00089640  .rdata   W  [manage], handle hello fail; packet version mismatch, require-packet-version:%d, session-id:0x%I64X, mgt-wid:%d, packet-version:%d
+ 1203 0x00089750  .rdata   W  [manage], handle hello ok, session-id:0x%I64X, mgt-wid:%d, packet-version:%d
+ 1204 0x000897F0  .rdata   W  [manage], not authed session, session:0x%.16I64X
+ 1205 0x000898A0  .rdata   W  update perf timer
+ 1206 0x000898C8  .rdata   W  UpdatePerfCounter::HandleEvent
+ 1207 0x00089910  .rdata   W  [%s], %s; finish update perf counter, 
+ 1208 0x00089960  .rdata   W  UpdatePerfCounter.cpp
+ 1209 0x00089990  .rdata   W  RELOADING
+ 1210 0x000899A8  .rdata   W  COOLDOWNED
+ 1211 0x000899C0  .rdata   W  COOLDOWNING
+ 1212 0x000899D8  .rdata   W  FLUSHING
+ 1213 0x000899F0  .rdata   W  INVALID
+ 1214 0x00089A00  .rdata   W  RUNNING
+ 1215 0x00089A10  .rdata   W  STARTING
+ 1216 0x00089A28  .rdata   W  STOPPING
+ 1217 0x00089A40  .rdata   W  STOPPED
+ 1218 0x00089A50  .rdata   W  UNKNOWN
+ 1219 0x00089A60  .rdata   W  service
+ 1220 0x00089A70  .rdata   W  --conf
+ 1221 0x00089A80  .rdata   W  --uninstall
+ 1222 0x00089A98  .rdata   W  --install
+ 1223 0x00089AB0  .rdata   W  --text
+ 1224 0x00089AC0  .rdata   W  --window-exitcmd
+ 1225 0x00089AE8  .rdata   W  --window
+ 1226 0x00089B00  .rdata   W  --version
+ 1227 0x00089B18  .rdata   W  --help
+ 1228 0x00089B28  .rdata   W  Usage: %s [<option>]
+ 1229 0x00089B58  .rdata   W        %s
+ 1230 0x00089B70  .rdata   W          : this screen.
+ 1231 0x00089BA0  .rdata   W          : version.
+ 1232 0x00089BD0  .rdata   W          : window console mode. DEFAULT
+ 1233 0x00089C20  .rdata   W          : window console mode and exit cmd
+ 1234 0x00089C78  .rdata   W          : text console mode.
+ 1235 0x00089CC0  .rdata   W        %s [<postfix>] [<confdir>]
+ 1236 0x00089D10  .rdata   W          : install service [with service name <postfix>] [with config dir <confdir>].
+ 1237 0x00089DC0  .rdata   W        %s [<postfix>]
+ 1238 0x00089DF0  .rdata   W          : uninstall service [with service name <postfix>].
+ 1239 0x00089E68  .rdata   W  source\Daemon.cpp
+ 1240 0x00089E90  .rdata   W  == CRASH == [daemon], invalid run mode
+ 1241 0x00089EE0  .rdata   A  source\Daemon.cpp
+ 1242 0x00089F00  .rdata   W  0.0.210.359
+ 1243 0x00089F20  .rdata   W  %s %s %s / PlatformBinary server %s
+ 1244 0x00089F70  .rdata   W  [%s], cannot open console, daemon: %s
+ 1245 0x00089FC0  .rdata   W  [%s], cannot start, daemon: %s
+ 1246 0x0008A000  .rdata   W  [%s], reload failed; not running
+ 1247 0x0008A050  .rdata   W  [%s], cooldown failed; not running
+ 1248 0x0008A0A0  .rdata   W  [%s], starting, daemon: %s, version: %s
+ 1249 0x0008A0F0  .rdata   W  [%s], log initialize failed, daemon: %s
+ 1250 0x0008A140  .rdata   W  [%s], Starting, daemon: %s, version: %s, desc: %s
+ 1251 0x0008A1B0  .rdata   W  [%s], Network Configuration, daemon: %s, hostname: %s, public: %s, internal: %s
+ 1252 0x0008A250  .rdata   W  [%s], initialize error, daemon: %s
+ 1253 0x0008A2A0  .rdata   W  [%s], network initialize error, daemon: %s
+ 1254 0x0008A2F8  .rdata   W  [%s], onStart fail, daemon: %s
+ 1255 0x0008A340  .rdata   W  [%s], start, daemon: %s, version: %s, loading time: %I64d
+ 1256 0x0008A3C0  .rdata   W  [%s], start, daemon: %s, version: %s
+ 1257 0x0008A410  .rdata   W  [%s], stop, daemon: %s, version: %s
+ 1258 0x0008A460  .rdata   W  [%s], stopping, daemon: %s, version: %s
+ 1259 0x0008A4B0  .rdata   W  [%s], stopped, daemon: %s, version: %s
+ 1260 0x0008A500  .rdata   W  [%s], service control dispatcher faild, daemon: %s, code: %s
+ 1261 0x0008A580  .rdata   W  %d.%d.%d.%d
+ 1262 0x0008A598  .rdata   W  %s%s
+ 1263 0x0008A5B0  .rdata   W  [%s], internal address is not found; set public address
+ 1264 0x0008A620  .rdata   W  [%s], public address is not found
+ 1265 0x0008A670  .rdata   W  [%s], no wait; wait interval is less than threshold, wait: %d, threshold: %d
+ 1266 0x0008A790  .rdata   W  %04d/%02d/%02d-%02d:%02d:%02d%s%s
+ 1267 0x0008A7D8  .rdata   W  source\RefCntObject.cpp
+ 1268 0x0008A810  .rdata   W  [refcnt-history], already dumped, ptr:0x%p, tag:0x%08x
+ 1269 0x0008A880  .rdata   W  [refcnt-history], history dump, ptr:0x%p, tag:0x%08x, history-count:%d, history-max:%d
+ 1270 0x0008A930  .rdata   W  unknown_file
+ 1271 0x0008A950  .rdata   W  addref
+ 1272 0x0008A960  .rdata   W  delref
+ 1273 0x0008A970  .rdata   W  [refcnt-history], ptr:0x%p, tag:0x%08x, time:%s, thread-id:%d, seq:%d, op:%s, ref:%d, calc-ref:%d, file:%s, line:%d
+ 1274 0x0008AA58  .rdata   W  alert-sender
+ 1275 0x0008AA78  .rdata   W  source\AlertSender.cpp
+ 1276 0x0008AAA8  .rdata   W  %s%s,
+ 1277 0x0008AB10  .rdata   W  source\Memory.cpp
+ 1278 0x0008AB40  .rdata   W  == CRASH == [memory], already initialized memory manager, section: %d
+ 1279 0x0008ABD0  .rdata   W  undef6
+ 1280 0x0008ABE0  .rdata   W  undef5
+ 1281 0x0008ABF0  .rdata   W  undef4
+ 1282 0x0008AC00  .rdata   W  undef3
+ 1283 0x0008AC10  .rdata   W  undef2
+ 1284 0x0008AC20  .rdata   W  undef1
+ 1285 0x0008AC30  .rdata   W  archive
+ 1286 0x0008AC40  .rdata   W  resource
+ 1287 0x0008AC58  .rdata   W  notice
+ 1288 0x0008AC68  .rdata   W  trace
+ 1289 0x0008AC78  .rdata   W  debug
+ 1290 0x0008AC88  .rdata   W  error
+ 1291 0x0008ACA0  .rdata   W  source\Log.cpp
+ 1292 0x0008ACC0  .rdata   W  %s, error: %d, msg: %s
+ 1293 0x0008AD18  .rdata   W  source\Packet.cpp
+ 1294 0x0008AD40  .rdata   A  source\Packet.cpp
+ 1295 0x0008AD58  .rdata   W  source\Session.cpp
+ 1296 0x0008AD80  .rdata   W  [session], OnConnect failed, id:%I64x, this:%p
+ 1297 0x0008ADE0  .rdata   W  [session], Connection::Accept failed, id:%I64x, this:%p, error:%d
+ 1298 0x0008AE70  .rdata   W  [session], OnAccept failed, id:%I64x, this:%p
+ 1299 0x0008AED0  .rdata   W  [session], accepted from, port id: %u, session id:%I64x, this:%p, ip:%s, port:%d, socket:%p
+ 1300 0x0008AF90  .rdata   W  [session], trying to reconnect after %d msec, id:%I64x, this:%p, addr:(%s:%d)
+ 1301 0x0008B030  .rdata   W  [session], network module is terminated; cancel reconnect, id:%I64x, this:%p
+ 1302 0x0008B0D0  .rdata   W  [session], cannot reconnect session; option is not set or no timer, id:%I64x, this:%p
+ 1303 0x0008B180  .rdata   W  [session], connect is alive; cannot reconnect, id:%I64x, this:%p, state:%d
+ 1304 0x0008B220  .rdata   W  [session], connect timeout, id:%I64x, this:%p
+ 1305 0x0008B280  .rdata   W  [session], reconnect failed; add to global timer error, id:%I64x, this:%p
+ 1306 0x0008B320  .rdata   W  [session], invalid state; cancel reconnect, id:%I64x, this:%p, state:%d
+ 1307 0x0008B3B0  .rdata   W  [session], reconnect failed; add to global timer error, id:%I64x, this:%p, error:%d
+ 1308 0x0008B460  .rdata   W  [session], something remain to send, id:%I64x, this:%p
+ 1309 0x0008B4D0  .rdata   W  [session], close called; stop reconnect, id:%I64x, this:%p, state:%d, result:%s
+ 1310 0x0008B570  .rdata   W  [session], close called; remove session, id:%I64x, this:%p, state:%d
+ 1311 0x0008B600  .rdata   W  [session], close called; don't remove session, id:%I64x, this:%p, state:%d
+ 1312 0x0008B6A0  .rdata   W  [session], recv error, not connected, id:%I64x, this:%p, state:%d
+ 1313 0x0008B730  .rdata   W  [session], recv error; Connection::AsyncRecv failed, id:%I64x, this:%p, error:%d
+ 1314 0x0008B7E0  .rdata   W  [session], recv zero; socket has closed, id:%I64x, this:%p
+ 1315 0x0008B860  .rdata   W  [session], invalid received size, id:%I64x, this:%p, bytes:%d
+ 1316 0x0008B8E0  .rdata   W  [session], handle packet failed, id:%I64x, this:%p
+ 1317 0x0008B950  .rdata   W  [session], next recv error, id:%I64x, this:%p, error:%d
+ 1318 0x0008B9C0  .rdata   W  [session], next send error, id:%I64x, this:%p, error:%d
+ 1319 0x0008BA30  .rdata   W  [session], CompleteAsyncConnect failed, id:%I64x, this:%p, error:%d
+ 1320 0x0008BAC0  .rdata   W  [session], first recv error, id:%I64x, this:%p, error:%d
+ 1321 0x0008BB40  .rdata   W  == CRASH == [session], invalid event, id:%I64x, this:%p, context:%d
+ 1322 0x0008BBD0  .rdata   W  [session], packet handler failed, id:%I64x, this:%p, port-running:%s
+ 1323 0x0008BC60  .rdata   W  [session], clear recv buffer error, id:%I64x, this:%p
+ 1324 0x0008BCD0  .rdata   A  source\Session.cpp
+ 1325 0x0008BCF0  .rdata   W  == CRASH == [session], packet concatenater parameter is NULL, id:%I64x, this:%p
+ 1326 0x0008BD90  .rdata   W  == CRASH == [session], packet concatenater is already set, id:%I64x, this:%p
+ 1327 0x0008BE30  .rdata   W  [session], cannot send packet; not connected, id:%I64x, this:%p, state:%d, socket:%I32x
+ 1328 0x0008BEE0  .rdata   W  [session], cannot send packet; async send failed, id:%I64x, this:%p, state:%d, socket:%I32x, error:%d
+ 1329 0x0008BFE0  .rdata   W  source\PacketUtil.cpp
+ 1330 0x0008C010  .rdata   A  source\PacketUtil.cpp
+ 1331 0x0008C030  .rdata   W  [packet], packet is null pointer
+ 1332 0x0008C080  .rdata   W  [packet], not enough free size in packet, free size:%d, format:%s
+ 1333 0x0008C110  .rdata   W  [packet], too many nested Repeat Format, current depth:%d, format:%s
+ 1334 0x0008C1A0  .rdata   W  [packet], invalid PushRepeatCount call when format is not 'C', format:%s, index:%d
+ 1335 0x0008C250  .rdata   W  [packet], invalid PushRepeatCount call when inner format is not 'C', format:%s, index:%d, innerFormat:%s, innerIndex:%d
+ 1336 0x0008C340  .rdata   W  [packet], invalid pop opertion , top:%d
+ 1337 0x0008C390  .rdata   W  [packet], invalid pop repeat operation when format's start[top] is not 'C', format:%s, top:%d, start[top]:%d
+ 1338 0x0008C470  .rdata   W  [packet], invalid pop repeat operation when sub format's start[top] is not 'C', format:%s, subformat:%s, top:%d, start[top]:%d
+ 1339 0x0008C5E8  .rdata   A  ACCESS_VIOLATION
+ 1340 0x0008C600  .rdata   A  DATATYPE_MISALIGNMENT
+ 1341 0x0008C618  .rdata   A  BREAKPOINT
+ 1342 0x0008C628  .rdata   A  SINGLE_STEP
+ 1343 0x0008C638  .rdata   A  ARRAY_BOUNDS_EXCEEDED
+ 1344 0x0008C650  .rdata   A  FLT_DENORMAL_OPERAND
+ 1345 0x0008C668  .rdata   A  FLT_DIVIDE_BY_ZERO
+ 1346 0x0008C680  .rdata   A  FLT_INEXACT_RESULT
+ 1347 0x0008C698  .rdata   A  FLT_INVALID_OPERATION
+ 1348 0x0008C6B0  .rdata   A  FLT_OVERFLOW
+ 1349 0x0008C6C0  .rdata   A  FLT_STACK_CHECK
+ 1350 0x0008C6D0  .rdata   A  FLT_UNDERFLOW
+ 1351 0x0008C6E0  .rdata   A  INT_DIVIDE_BY_ZERO
+ 1352 0x0008C6F8  .rdata   A  INT_OVERFLOW
+ 1353 0x0008C708  .rdata   A  PRIV_INSTRUCTION
+ 1354 0x0008C720  .rdata   A  IN_PAGE_ERROR
+ 1355 0x0008C730  .rdata   A  ILLEGAL_INSTRUCTION
+ 1356 0x0008C748  .rdata   A  NONCONTINUABLE_EXCEPTION
+ 1357 0x0008C768  .rdata   A  STACK_OVERFLOW
+ 1358 0x0008C778  .rdata   A  INVALID_DISPOSITION
+ 1359 0x0008C790  .rdata   A  GUARD_PAGE
+ 1360 0x0008C7A0  .rdata   A  INVALID_HANDLE
+ 1361 0x0008C7B0  .rdata   A  USER_ASSERT_FAILED
+ 1362 0x0008C7CC  .rdata   A  Registers:
+ 1363 0x0008C7E0  .rdata   A  RAX=%016I64X  RBX=%016I64X  RCX=%016I64X  RDX=%016I64X
+ 1364 0x0008C818  .rdata   A  RSI=%016I64X  RDI=%016I64X  RBP=%016I64X  RSP=%016I64X
+ 1365 0x0008C850  .rdata   A  RIP=%016I64X  FLG=%016X   R8=%016I64X   R9=%016I64X
+ 1366 0x0008C885  .rdata   A  R10=%016I64X  R11=%016I64X  R12=%016I64X  R13=%016I64X
+ 1367 0x0008C8BD  .rdata   A  R14=%016I64X  R15=%016I64X
+ 1368 0x0008C8E0  .rdata   W  dbghelp.dll
+ 1369 0x0008C8F8  .rdata   A  SymInitialize
+ 1370 0x0008C908  .rdata   A  SymCleanup
+ 1371 0x0008C918  .rdata   A  StackWalk64
+ 1372 0x0008C928  .rdata   A  SymFunctionTableAccess64
+ 1373 0x0008C948  .rdata   A  SymGetModuleBase64
+ 1374 0x0008C960  .rdata   A  SymGetSymFromAddr64
+ 1375 0x0008C978  .rdata   A  SymGetLineFromAddr64
+ 1376 0x0008C990  .rdata   A  SymGetOptions
+ 1377 0x0008C9A0  .rdata   A  SymSetOptions
+ 1378 0x0008C9B0  .rdata   A  MiniDumpWriteDump
+ 1379 0x0008C9CC  .rdata   A  Call Stacks:
+ 1380 0x0008C9E0  .rdata   A  0x%016I64X
+ 1381 0x0008C9F0  .rdata   A    %s() + %I64d byte(s)
+ 1382 0x0008CA13  .rdata   A  [0x%016I64X 0x%016I64X 0x%016I64X 0x%016I64X]
+ 1383 0x0008CA4B  .rdata   A  {%s, line %d + %d byte(s)}
+ 1384 0x0008CA6B  .rdata   A  {%s, line %d}
+ 1385 0x0008CA88  .rdata   W  source\CrashHandler.cpp
+ 1386 0x0008CAB8  .rdata   A  source\CrashHandler.cpp
+ 1387 0x0008CACE  .rdata   W  p.\log\
+ 1388 0x0008CAE0  .rdata   W  fatal\
+ 1389 0x0008CAF8  .rdata   W  %Y%m%d-%H%M%S
+ 1390 0x0008CB18  .rdata   W  ,%d),
+ 1391 0x0008CB30  .rdata   W  ***************************************
+ 1392 0x0008CB90  .rdata   W  ** EXCEPTION_STACK_OVERFLOW occurred **
+ 1393 0x0008CBE8  .rdata   W  %s%s(%d)
+ 1394 0x0008CC00  .rdata   W  %sMain(%d)
+ 1395 0x0008CC18  .rdata   W  ,%Y%m%d-%H%M%S
+ 1396 0x0008CC38  .rdata   W  .log
+ 1397 0x0008CC48  .rdata   W  ,tiny.dmp
+ 1398 0x0008CC60  .rdata   W  .dmp
+ 1399 0x0008CC70  .rdata   A  %Y/%m/%d %H:%M:%S
+ 1400 0x0008CC88  .rdata   A  Time: %s
+ 1401 0x0008CC98  .rdata   A  Code: %s [%08X]
+ 1402 0x0008CCB0  .rdata   A  Address: %016p %s [%04X:%016I64X]
+ 1403 0x0008CCD8  .rdata   A  Assert Failed: %s, %d
+ 1404 0x0008CCF0  .rdata   A  Assert Description: %S
+ 1405 0x0008CD10  .rdata   A  Crashed at 
+ 1406 0x0008CD20  .rdata   A  %s() + %I64d byte(s)
+ 1407 0x0008CD40  .rdata   A   {%s, line %d + %d byte(s)}
+ 1408 0x0008CD60  .rdata   A   {%s, line %d}
+ 1409 0x0008CD78  .rdata   A  Write to
+ 1410 0x0008CD88  .rdata   A  Read from
+ 1411 0x0008CD98  .rdata   A  Access Violataion: %s 0x%Ix
+ 1412 0x0008CDC0  .rdata   W  source\Network.cpp
+ 1413 0x0008CDE8  .rdata   A  source\Network.cpp
+ 1414 0x0008CE00  .rdata   W  CreateIoCompletionPort
+ 1415 0x0008CE30  .rdata   W  Worker Thread Initialize Error
+ 1416 0x0008CE70  .rdata   W  Crypt Module initialized failed(%d)
+ 1417 0x0008CEC8  .rdata   W  WSAStartup
+ 1418 0x0008CEE0  .rdata   W  WSASocket()
+ 1419 0x0008CEF8  .rdata   W  WSAIoctl()
+ 1420 0x0008CF40  .rdata   W  source\Channel.cpp
+ 1421 0x0008CF68  .rdata   A  source\Channel.cpp
+ 1422 0x0008CF80  .rdata   W  Channel(%p, %I64X), session(%p, %I64X), removing session(%p, %I64X)
+ 1423 0x0008D050  .rdata   W  %s\%s
+ 1424 0x0008D060  .rdata   W  [config], cannot load xml reader library, file: %s
+ 1425 0x0008D0D0  .rdata   W  [config], xml reader check version failed, file: %s, required: %s, loaded: %s, platform binary:%d
+ 1426 0x0008D1A0  .rdata   W  [config], xml reader library initialize failed.
+ 1427 0x0008D200  .rdata   A  CreateXmlConfigReader
+ 1428 0x0008D218  .rdata   A  DestroyXmlConfigReader
+ 1429 0x0008D230  .rdata   A  EncodeToConfigPacket
+ 1430 0x0008D248  .rdata   A  DecodeFromConfigPacket
+ 1431 0x0008D260  .rdata   W  [config], cannot create xml config, file: %s
+ 1432 0x0008D2C0  .rdata   W  [config], xml config library initialize failed, file: %s, error: %s
+ 1433 0x0008D350  .rdata   W  [config], cannot load config, file: %s, error: %s
+ 1434 0x0008D3B8  .rdata   W  source\DaemonConfig.cpp
+ 1435 0x0008D3E8  .rdata   W  [%s], ==== %s ====
+ 1436 0x0008D410  .rdata   W  [%s], %s : %d
+ 1437 0x0008D430  .rdata   W  [%s], %s : %I64d
+ 1438 0x0008D458  .rdata   W  [%s], %s : %f
+ 1439 0x0008D488  .rdata   W  [%s], %s : %s
+ 1440 0x0008D4B8  .rdata   W  %s %s
+ 1441 0x0008D4C8  .rdata   W  source\Db.cpp
+ 1442 0x0008D4E8  .rdata   A  source\Db.cpp
+ 1443 0x0008D4F8  .rdata   W  Invalid DB ID, %d, %p
+ 1444 0x0008D528  .rdata   W  %s: [%d] %s, %s
+ 1445 0x0008D548  .rdata   W  SQLAllocHandle(SQL_HANDLE_ENV)
+ 1446 0x0008D590  .rdata   W  SQLSetEnvAttr(SQL_ATTR_ODBC_VERSION, %d)
+ 1447 0x0008D5F0  .rdata   W  DbTransaction::BindCol(), Not initialized
+ 1448 0x0008D648  .rdata   W  SQLBindCol(%d, %d, %d, %p, %p)
+ 1449 0x0008D690  .rdata   W  DbTransaction::Execute(), Not initialized
+ 1450 0x0008D6F0  .rdata   W  DbTransaction::Prepare(), Not initialized
+ 1451 0x0008D750  .rdata   W  DbTransaction::Prepare(), Already called
+ 1452 0x0008D7A8  .rdata   W  SQLPrepare(%s)
+ 1453 0x0008D7D0  .rdata   W  DbTransaction::BindParam(), Not initialized
+ 1454 0x0008D830  .rdata   W  DbTransaction::BindParam(), Not prepared
+ 1455 0x0008D890  .rdata   W  SQLBindParameter(%d, %d, %d, %d, %d, %d, %p, %d, %p)
+ 1456 0x0008D900  .rdata   W  SQLExecute()
+ 1457 0x0008D920  .rdata   W  DbTransaction::Fetch(), Not initialized
+ 1458 0x0008D970  .rdata   W  SQLFetch()
+ 1459 0x0008D990  .rdata   W  DbConnection::connect(%p), Environment is not initialized
+ 1460 0x0008DA10  .rdata   W  SQLAllocHandle(SQL_HANDLE_DBC, %p)
+ 1461 0x0008DA58  .rdata   W  SQLDriverConnect()
+ 1462 0x0008DA80  .rdata   W  DbConnection::initStatement(), Connection is not initialized
+ 1463 0x0008DB00  .rdata   W  SQLAllocHandle(SQL_HANDLE_STMT, %p)
+ 1464 0x0008DB48  .rdata   W  advapi32.dll
+ 1465 0x0008DB68  .rdata   A  PerfStartProviderEx
+ 1466 0x0008DB80  .rdata   A  PerfStopProvider
+ 1467 0x0008DB98  .rdata   A  PerfSetCounterSetInfo
+ 1468 0x0008DBB0  .rdata   A  PerfCreateInstance
+ 1469 0x0008DBC8  .rdata   A  PerfDeleteInstance
+ 1470 0x0008DBE0  .rdata   A  PerfSetULongCounterValue
+ 1471 0x0008DC00  .rdata   A  PerfSetULongLongCounterValue
+ 1472 0x0008DC20  .rdata   A  PerfSetCounterRefValue
+ 1473 0x0008DC38  .rdata   A  PerfIncrementULongCounterValue
+ 1474 0x0008DC58  .rdata   A  PerfIncrementULongLongCounterValue
+ 1475 0x0008DC80  .rdata   A  PerfDecrementULongCounterValue
+ 1476 0x0008DCA0  .rdata   A  PerfDecrementULongLongCounterValue
+ 1477 0x0008DCD0  .rdata   W  %04d/%02d/%02d-%02d:%02d:%02d.%03d%s%s
+ 1478 0x0008DD20  .rdata   W  source\LogFile.cpp
+ 1479 0x0008DD50  .rdata   W  %s(%04d%02d%02d-%02d%02d%02d,%05d)
+ 1480 0x0008DD98  .rdata   W  %04d%02d%02d-%02d_%02d
+ 1481 0x0008DDC8  .rdata   W  %04d%02d%02d-%02d
+ 1482 0x0008DDF0  .rdata   W  %04d%02d%02d-%02d%02d%02d
+ 1483 0x0008DE28  .rdata   W  _%03d.log
+ 1484 0x0008DE40  .rdata   A  source\LogFile.cpp
+ 1485 0x0008DE60  .rdata   W  [log], file create error, fname:%s, error:%d, trycount:%d
+ 1486 0x0008DED8  .rdata   W  (%s),
+ 1487 0x0008DF18  .rdata   W  source\PacketBufferHandler.cpp
+ 1488 0x0008DF60  .rdata   W  == CRASH == [session], TrustedPacketBufferHandler; invalid packet size, id:%I64X, header->size:%d
+ 1489 0x0008E028  .rdata   W  source\Thread.cpp
+ 1490 0x0008E050  .rdata   W  source\DelayedRelease.cpp
+ 1491 0x0008E090  .rdata   W  [delayed release], allocation failed, callback:%p, ref1:%p, ref2:%p, ref3:%p
+ 1492 0x0008E260  .rdata   W  Unknown type %C
+ 1493 0x0008E280  .rdata   W  source\PacketBuffer.cpp
+ 1494 0x0008E2B0  .rdata   A  source\PacketBuffer.cpp
+ 1495 0x0008E2C6  .rdata   W  pCompose overflow.
+ 1496 0x0008E2F0  .rdata   W  length underflow
+ 1497 0x0008E318  .rdata   W  string buffer is too small
+ 1498 0x0008E350  .rdata   W  length overflow
+ 1499 0x0008E370  .rdata   W  src size underflow
+ 1500 0x0008E398  .rdata   W  not enough buffer
+ 1501 0x0008E3C0  .rdata   W  buffer overflow
+ 1502 0x0008E3E0  .rdata   W  invalid property type id
+ 1503 0x0008E418  .rdata   W  src count underflow
+ 1504 0x0008E440  .rdata   W  Decompose overflow.
+ 1505 0x0008E470  .rdata   W  PacketBuffer, cannot ecrypt packet, error-code:%d
+ 1506 0x0008E4E0  .rdata   W  == CRASH == [PacketBuffer], _list
+ 1507 0x0008E524  .rdata   W   NULL
+ 1508 0x0008E534  .rdata   W   _count(%d)
+ 1509 0x0008E580  .rdata   W  state-ok2
+ 1510 0x0008E598  .rdata   W  state-req2
+ 1511 0x0008E5B0  .rdata   W  state-ok
+ 1512 0x0008E5C8  .rdata   W  state-req
+ 1513 0x0008E5E0  .rdata   W  cooldown-fail
+ 1514 0x0008E600  .rdata   W  cooldown-ok
+ 1515 0x0008E618  .rdata   W  cooldown-req
+ 1516 0x0008E638  .rdata   W  reload-fail
+ 1517 0x0008E650  .rdata   W  reload-ok
+ 1518 0x0008E668  .rdata   W  reload-req
+ 1519 0x0008E680  .rdata   W  PipeCommandProcess
+ 1520 0x0008E6A8  .rdata   W  PipeConsole
+ 1521 0x0008E6C0  .rdata   W  source\PipeConsole.cpp
+ 1522 0x0008E6F0  .rdata   W  [pipe-console], cannot start pipe command process thread, error:%d
+ 1523 0x0008E780  .rdata   W  [pipe-console], cannot start pipe thread, error:%d
+ 1524 0x0008E7E8  .rdata   W  error "invalid cmd"
+ 1525 0x0008E810  .rdata   W  [pipe-console], invalid request, cmd:%s
+ 1526 0x0008E860  .rdata   W  thread frozen, name:%s, id:0x%08x
+ 1527 0x0008E8B0  .rdata   W  [thread], thread frozen, name:%s, id:0x%08x, frozen-seconds:%d, max-frozen-seconds:%d
+ 1528 0x0008E960  .rdata   A  source\PipeConsole.cpp
+ 1529 0x0008E978  .rdata   W  "%s" 
+ 1530 0x0008E988  .rdata   W  "%s:%s" 
+ 1531 0x0008E9A0  .rdata   W  %s %s %s
+ 1532 0x0008E9B8  .rdata   W  %s %s %s %s
+ 1533 0x0008E9D0  .rdata   W  [pipe-console], WaitForMultipleObject error, error:%d
+ 1534 0x0008EA40  .rdata   W  [pipe-console], connect failed, error:%d
+ 1535 0x0008EAA0  .rdata   W  [pipe-console], invalid pipe state, state:%d
+ 1536 0x0008EB00  .rdata   W  \\.\pipe\bns_daemon_%08x
+ 1537 0x0008EB40  .rdata   W  [pipe-console], cannot initialize pipe; create event failed, error:%d
+ 1538 0x0008EBD0  .rdata   W  [pipe-console], cannot initialize pipe; create named pipe failed, error:%d
+ 1539 0x0008EC70  .rdata   W  [pipe-console], cannot connect pipe; ConnectNamedPipe failed, error:%d
+ 1540 0x0008ED00  .rdata   W  [pipe-console], disconnect named pipe failed, error:%d
+ 1541 0x0008EDC0  .rdata   W  source\Timer.cpp
+ 1542 0x0008EDE8  .rdata   A  source\Timer.cpp
+ 1543 0x0008EE00  .rdata   W  TimerQueue::Remove() Error, timer index = %d
+ 1544 0x0008EE68  .rdata   W  source\LogBuffer.cpp
+ 1545 0x0008EEA0  .rdata   W  == CRASH == [LogBuffer], _list
+ 1546 0x0008EEDE  .rdata   W   NULL
+ 1547 0x0008EEEE  .rdata   W   _count(%d)
+ 1548 0x0008EF60  .rdata   W  WinMsgHandler
+ 1549 0x0008EF80  .rdata   W  source\WindowConsole.cpp
+ 1550 0x0008EFC0  .rdata   W  == CRASH == [console], already opened
+ 1551 0x0008F010  .rdata   W  bsConsole_sv64.dll
+ 1552 0x0008F038  .rdata   A  CreateConsoleWindow
+ 1553 0x0008F050  .rdata   A  DestroyConsoleWindow
+ 1554 0x0008F100  .rdata   W  source\WinServiceConsole.cpp
+ 1555 0x0008F140  .rdata   A  source\WinServiceConsole.cpp
+ 1556 0x0008F160  .rdata   W  RegisterServiceCtrlHandler failed
+ 1557 0x0008F1B0  .rdata   W  reportStatusToSCManager(SERVICE_START_PENDING) failed
+ 1558 0x0008F220  .rdata   W  Daemon Start failed
+ 1559 0x0008F248  .rdata   W  SetServiceStatus failed
+ 1560 0x0008F278  .rdata   W  %s (0x%x)
+ 1561 0x0008F298  .rdata   W  %s %s: %d
+ 1562 0x0008F2B0  .rdata   W  Unable to register [%s] - %s
+ 1563 0x0008F2F0  .rdata   W   "--conf=%s"
+ 1564 0x0008F318  .rdata   W  [%s] was registered.
+ 1565 0x0008F348  .rdata   W  CreateService failed - %s
+ 1566 0x0008F380  .rdata   W  OpenSCManager failed - %s
+ 1567 0x0008F3B8  .rdata   W  Stopping [%s]...
+ 1568 0x0008F3E2  .rdata   W  [%s] was stopped.
+ 1569 0x0008F40A  .rdata   W  Failed to stop [%s].
+ 1570 0x0008F438  .rdata   W  [%s] was unregistered.
+ 1571 0x0008F468  .rdata   W  DeleteService failed - %s
+ 1572 0x0008F4A0  .rdata   W  OpenService failed - %s
+ 1573 0x0008F550  .rdata   W  == CRASH == [memory], do not use this function
+ 1574 0x0008F5B0  .rdata   W  E:\DailyBuild01\RankingDaemon-GARENA-0.0.210\depot\Branch\210GRN\Program\Server\BloodLib\include\MemoryManager.h
+ 1575 0x0008F6A0  .rdata   W  == CRASH == [memory], Page Pool Memory Manager already initialized
+ 1576 0x0008F728  .rdata   W  source\MemoryManager.cpp
+ 1577 0x0008F760  .rdata   W  == CRASH == [memory], Page Pool Memory Manager initialization failed, size: %d
+ 1578 0x0008F800  .rdata   W  == CRASH == [memory], Page Pool Memory Manager allocation size is invalid, size: %d
+ 1579 0x0008F8B0  .rdata   W  == CRASH == [memory], static page memory manager initialization failed, page: %p, size: %d, allocated: %d
+ 1580 0x0008F990  .rdata   W  [memory], static page memory not initialized
+ 1581 0x0008F9F0  .rdata   W  [memory], static page memory full, free size: %d, size: %d
+ 1582 0x0008FA68  .rdata   A  deque<T> too long
+ 1583 0x0008FB68  .rdata   W  source\LogMedia.cpp
+ 1584 0x0008FBC0  .rdata   W  == CRASH == [session], send parameter is invalid, count %d, pbufferList: %p
+ 1585 0x0008FC58  .rdata   W  source\SessionBuffer.cpp
+ 1586 0x0008FC90  .rdata   W  == CRASH == [session], cannot remove send buffer; curSendingList is NULL, session-id:%I64X, sent-size:%u, context-buffer:0x%p, context-buffer-count:%d
+ 1587 0x0008FDC0  .rdata   W  == CRASH == [session], SessionSendBuffer Initialize error
+ 1588 0x0008FE40  .rdata   W  == CRASH == [port], not cleared, id: %d
+ 1589 0x0008FE90  .rdata   W  source\Port.cpp
+ 1590 0x0008FEB0  .rdata   W  == CRASH == [port], session pool is already initialized, id: %d
+ 1591 0x0008FF30  .rdata   W  [port], cannot make session, id: %d
+ 1592 0x0008FF80  .rdata   W  == CRASH == [port], invalid session in removing, id: %d
+ 1593 0x0008FFF0  .rdata   A  source\Port.cpp
+ 1594 0x0008FFFE  .rdata   W  pInitialize first!
+ 1595 0x00090030  .rdata   W  [session], removed, port-id:%u, session-id:%I64x, session:%p
+ 1596 0x000900B0  .rdata   W  Session List if full, %d
+ 1597 0x000900F0  .rdata   W  [port], Cannot find empty slot in session list, id: %d
+ 1598 0x00090160  .rdata   W  [session], created, port-id:%u, session-id:%I64x, session:%p
+ 1599 0x00090220  .rdata   W  source\Connection.cpp
+ 1600 0x00090250  .rdata   A  source\Connection.cpp
+ 1601 0x00090270  .rdata   W  [connection], Accept failed, invalid parameter SOCKET:0x%I64x, ipaddress:%d, port:%d
+ 1602 0x00090320  .rdata   W  ConnectEx()
+ 1603 0x00090340  .rdata   W  [session], test, reconnect, this:%p, addr:(%s:%d)
+ 1604 0x000903A8  .rdata   W  setsocketopt()
+ 1605 0x000903C8  .rdata   W  WSARecv()
+ 1606 0x000903E0  .rdata   W  WSASend()
+ 1607 0x00090400  .rdata   W  setsockopt(), setup TCP_NODELAY opt failed
+ 1608 0x00090458  .rdata   W  bind()
+ 1609 0x00090470  .rdata   W  IoWorker
+ 1610 0x00090488  .rdata   W  source\IoWorkerThread.cpp
+ 1611 0x000904C0  .rdata   A  source\IoWorkerThread.cpp
+ 1612 0x000904E0  .rdata   W  [worker], run flag has off; stop, id: %d
+ 1613 0x00090540  .rdata   W  [worker], catch terminiate event, id: %d
+ 1614 0x000905A0  .rdata   W  [worker], event object handle failed, id: %d
+ 1615 0x00090600  .rdata   W  [worker], IOCP error, error: %d
+ 1616 0x00090640  .rdata   W  [worker], stopped, id: %d
+ 1617 0x000906A0  .rdata   W  source\Listener.cpp
+ 1618 0x000906C8  .rdata   A  source\Listener.cpp
+ 1619 0x000906E0  .rdata   W  setsockopt(), TCP_NODELAY, TRUE
+ 1620 0x00090720  .rdata   W  CreateIoCompletionPort()
+ 1621 0x00090760  .rdata   W  [listener], handle failed event received, port:%d, id:%u, socket:%I64x, internal:%I64x
+ 1622 0x00090810  .rdata   W  AcceptEx()
+ 1623 0x00090830  .rdata   W  [listener], port is not opened, id:%d, port:%d
+ 1624 0x00090890  .rdata   W  setsockopt()
+ 1625 0x000908B0  .rdata   W  [listener], cannot make new session, port:%d, remote-address:(%s:%d)
+ 1626 0x00090978  .rdata   A  %03d.%03d.%03d.%03d
+ 1627 0x00090990  .rdata   A  %02X:%02X:%02X:%02X:%02X:%02X
+ 1628 0x000909C0  .rdata   A  ????TOOLISSUGAMECACHXXXXXXXXXXXXXXXXXXXXPOSTCRAFMKTDMKTRXXXXXXXXXXXXXXXXMGMTGMAUXXXXLBBDLBBGACIDSMCPINFGACHVENGTARLBRANK
+ 1629 0x0009BE78  .rdata   A  ae\OP
+ 1630 0x0009C023  .rdata   A  rv!V5
+ 1631 0x0009C0CD  .rdata   A  $m/eH
+ 1632 0x0009C13D  .rdata   A  6'J`+3
+ 1633 0x0009C14F  .rdata   A  s39'J
+ 1634 0x0009C19C  .rdata   A  }9'7X/9'
+ 1635 0x0009C1BC  .rdata   A  ./{b7
+ 1636 0x0009C220  .rdata   A  mx4T*u
+ 1637 0x0009C89E  .rdata   A  V%qVz
+ 1638 0x0009CA90  .rdata   A  Ig^tp3t
+ 1639 0x0009CBF8  .rdata   A  :@ T/l
+ 1640 0x0009CC88  .rdata   A  tr4)N
+ 1641 0x0009CED7  .rdata   A  7n_|I
+ 1642 0x0009D052  .rdata   A  Z_Bv4
+ 1643 0x0009D2F4  .rdata   A  ewJj3
+ 1644 0x0009D36A  .rdata   A  P6.w|

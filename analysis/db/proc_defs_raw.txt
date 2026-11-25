@@ -1,0 +1,168 @@
+dbo.umsp_DeleteRankingSeason|-- ===========================================================
+-- Title		:	umsp_DeleteRankingSeason
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- =========================================================
+dbo.umsp_DeleteRankingSeasonResultSchedule|-- ===========================================================
+-- Title		:	umsp_DeleteRankingSeasonResultSchedule]
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- ==========================================
+dbo.umsp_InsertRankingSeason|-- ===========================================================
+-- Title		:	umsp_InsertRankingSeason
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- =========================================================
+dbo.umsp_InsertRankingSeasonResultSchedule|-- ===========================================================
+-- Title		:	umsp_InsertRankingSeasonResultSchedule
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ===========================================
+dbo.umsp_RetrieveBlackArchiveList|-- ===========================================================
+-- Title		:	umsp_RetrieveBlackArchiveList
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- ====================================================
+dbo.umsp_RetrieveBlackList|-- ===========================================================
+-- Title		:	umsp_RetrieveBlackList
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- History		:	2016.03.30 Modified for new field(ExpiredTime(da
+dbo.umsp_RetrieveRankingSeasonBySeasonContentsType|-- ===========================================================
+-- Title		:	umsp_RetrieveRankingSeasonBySeasonContentsType
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- ===================================
+dbo.umsp_RetrieveRankingSeasonResultSchedule|-- ===========================================================
+-- Title		:	umsp_RetrieveRankingSeasonResultSchedule
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- =========================================
+dbo.umsp_UpdateRankingSeasonStateToForcedExpiration|-- ===========================================================
+-- Title		:	umsp_UpdateRankingSeasonStateToForcedExpiration
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.11.13
+-- Description	:	
+-- ==================================
+dbo.umsp_UpdateRankingSeasonStateToRegistrationComplete|-- ===========================================================
+-- Title		:	umsp_UpdateRankingSeasonStateToRegistrationComplete
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.15
+-- Description	:	
+-- ==============================
+dbo.usp_AccumulateSeasonInterimScore|-- ===========================================================
+-- Title		:	usp_AccumulateSeasonInterimScore
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- =================================================
+dbo.usp_CleanUpBlackList|-- ===========================================================
+-- Title		:	usp_CleanUpBlackList
+-- Author		:	Yoon-Shik Choo (soulmate@ncsoft.com)
+-- Create date	:	2016.03.30
+-- Description	:	
+-- History		:	
+-- ========================================
+dbo.usp_DeleteBlackList|-- ===========================================================
+-- Title		:	usp_DeleteBlackList
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ===========================================================
+C
+dbo.usp_InsertBlackList|-- ===========================================================
+-- Title		:	usp_InsertBlackList
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- History		:	2016.03.21 Modified for new field(ExpiredTime(datet
+dbo.usp_InsertBlackListFromFile|-- ===========================================================
+-- Title		:	usp_InsertBlackListFromFile
+-- Author		:	Yoon-Shik Choo (soulmate@ncsoft.com)
+-- Create date	:	2016.03.30
+-- Description	:	
+-- History		:	
+-- =================================
+dbo.usp_InsertPlayerSeasonScore|-- ===========================================================
+-- Title		:	usp_InsertPlayerSeasonScore
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ======================================================
+dbo.usp_LoadActivatedSeason|-- ===========================================================
+-- Title		:	usp_LoadActivatedSeason
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ==========================================================
+dbo.usp_LoadGuildRankingResultList|-- ===========================================================
+-- Title		:	usp_LoadGuildRankingResultList
+-- Author		:	??? / Yoon-shik Choo (soulmate@ncsoft.com)
+-- Create date	:	2016.07.01
+-- Description	:	
+-- ========================================
+dbo.usp_LoadLastAccumulateSeasonScoreTaskTime|-- ===========================================================
+-- Title		:	usp_LoadLastAccumulateSeasonScoreTaskTime
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ========================================
+dbo.usp_LoadResultSeason|-- ===========================================================
+-- Title		:	usp_LoadResultSeason
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ===========================================================
+
+dbo.usp_LoadSeasonResultSchedule|-- ===========================================================
+-- Title		:	usp_LoadSeasonResultSchedule
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- =====================================================
+dbo.usp_LoadSeasonScore|-- ===========================================================
+-- Title		:	usp_LoadSeasonScore
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ===========================================================
+C
+dbo.usp_LoadSeasonScorePerJob|-- ===========================================================
+-- Title		:	usp_LoadSeasonScorePerJob
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.08.31
+-- Description	:	
+-- ========================================================
+dbo.usp_LogError|
+CREATE PROCEDURE [dbo].[usp_LogError]
+    @ErrorLogID [int] = 0 OUTPUT  -- Contains the ErrorLogID of the row inserted
+                                  -- by uspLogError in the ErrorLog table.
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    -- Output parameter
+dbo.usp_PrintError|
+CREATE PROCEDURE [dbo].[usp_PrintError] 
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    -- Print error information. 
+    PRINT 'Error : '		+ CONVERT(varchar(50), ERROR_NUMBER()) +
+          ', Severity : '	+ CONVERT(varchar(5), ERROR_SEVERITY()) +
+          '
+dbo.usp_RetrieveRankingResultList|-- ===========================================================
+-- Title		:	usp_RetrieveRankingResultList
+-- Author		:	Youngsu Cho (zerosu@ncsoft.com)
+-- Create date	:	2015.10.06
+-- Description	:	
+-- ====================================================

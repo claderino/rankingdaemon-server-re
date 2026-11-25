@@ -1,0 +1,104 @@
+﻿<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<instrumentationManifest
+    xmlns="http://schemas.microsoft.com/win/2004/08/events"
+    xmlns:trace="http://schemas.microsoft.com/win/2004/08/events/trace"
+    xmlns:win="http://manifests.microsoft.com/win/2004/08/windows/events"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://schemas.microsoft.com/win/2004/08/events eventman.xsd"
+    >
+  <instrumentation>
+    <counters
+			xmlns="http://schemas.microsoft.com/win/2005/12/counters"
+			xmlns:auto-ns1="http://schemas.microsoft.com/win/2004/08/events"
+			schemaVersion="1.1"
+			>
+      <provider callback			= "custom"
+                applicationIdentity = "RankingDaemon.exe"
+                providerName		= "RankingDaemon"
+                providerType		= "userMode"
+                symbol				= "RankingDaemon"
+                providerGuid		= "{37C2A0FB-1E4E-49E4-A3C3-634F807042DE}">
+
+        <counterSet	guid 			= "{488D65D1-BF0E-4563-B109-B09A134826E1}"
+					uri				= "BnS.RankingDaemon"
+					name			= "BnS RankingDaemon"
+					description		= "BnS RankingDaemon"
+					symbol			= "Ranking"
+					instances		= "multipleAggregate">
+
+          <counter id				= "1"
+                   uri			    = "BnS.RankingDaemon.PcCount"
+                   name			    = "Pc Count"
+                   description		= "Pc Count"
+                   type         	= "perf_counter_large_rawcount"
+                   detailLevel		= "standard">
+          </counter>
+          <counter id           	= "2"
+                   uri          	= "BnS.RankingDaemon.InsertScoreCountPerSec"
+                   name         	= "InsertScoreJobCountPerSec"
+                   description  	= "InsertScoreJobCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "3"
+                   uri          	= "BnS.RankingDaemon.InsertScoreRemainCount"
+                   name         	= "InsertScoreRemainCount"
+                   description  	= "InsertScoreRemainCount"
+                   type         	= "perf_counter_large_rawcount"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "4"
+                   uri          	= "BnS.RankingDaemon.InsertSkipListCountPerSec"
+                   name         	= "InsertSkipListCountPerSec"
+                   description  	= "InsertSkipListCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "5"
+                   uri          	= "BnS.RankingDaemon.UpdateSkipListCountPerSec"
+                   name         	= "UpdateSkipListCountPerSec"
+                   description  	= "UpdateSkipListCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "6"
+                   uri          	= "BnS.RankingDaemon.DeleteSkipListCountPerSec"
+                   name         	= "DeleteSkipListCountPerSec"
+                   description  	= "DeleteSkipListCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "7"
+                   uri          	= "BnS.RankingDaemon.SearchSkipListCountPerSec"
+                   name         	= "SearchSkipListCountPerSec"
+                   description  	= "SearchSkipListCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "8"
+                   uri          	= "BnS.RankingDaemon.LookupSkipListCountPerSec"
+                   name         	= "LookupSkipListCountPerSec"
+                   description  	= "LookupSkipListCountPerSec"
+                   type         	= "perf_counter_bulk_count"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "9"
+                   uri          	= "BnS.RankingDaemon.LookupSkipListMaxDuration"
+                   name         	= "LookupSkipListMaxDuration"
+                   description  	= "LookupSkipListMaxDuration"
+                   type         	= "perf_counter_large_rawcount"
+                   detailLevel  	= "standard">
+          </counter>
+          <counter id           	= "10"
+                   uri          	= "BnS.RankingDaemon.MakeRankingListMaxDuration"
+                   name         	= "MakeRankingListMaxDuration"
+                   description  	= "MakeRankingListMaxDuration"
+                   type         	= "perf_counter_large_rawcount"
+                   detailLevel  	= "standard">
+          </counter>		  
+        </counterSet>
+      </provider>
+    </counters>
+  </instrumentation>
+</instrumentationManifest>

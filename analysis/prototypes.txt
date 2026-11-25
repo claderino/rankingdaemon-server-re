@@ -1,0 +1,8 @@
+# Prototypes applied before decompilation (analysis/ghidra/ExportDecomp.java).
+#   <hex rva>|<C prototype>
+# Only the diagnostics entry points: they are variadic, and with a prototype Ghidra names their
+# fixed arguments (level, __FILE__, __LINE__, format). The variadic *values* are passed on the
+# stack and are visible in the annotated assembly (analysis/disasm_annotated.txt).
+2BE80|void LogWrite(int level, ushort* file, int line, ushort* fmt, ...);
+2BF50|void LogWrite0(ushort* file, int line, ushort* fmt, ...);
+2BD00|void LogWriteA(void* a, int level, ushort* file, ushort* fmt, ...);

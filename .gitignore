@@ -1,0 +1,70 @@
+# Build outputs
+RankingDaemon/build/
+XmlReader_sv64/build/
+bsConsole_sv64/build/
+release/
+analysis/objs/
+analysis/*.exe
+analysis/*.obj
+analysis/*.dll
+analysis/*.pdb
+
+# Logs and runtime state
+log/
+*.log
+*.dmp
+transaction/
+tests/e2e/final/
+tests/e2e/finalo2/
+tests/e2e/finaldbg/
+tests/e2e/winmode/
+tests/e2e/myrun/
+tests/e2e/run*/
+*.out
+
+# Local copies of the ORIGINAL binaries / unpacked artifacts (do not publish;
+# regenerate locally from D:\service - see analysis/README if present)
+analysis/RankingDaemon.oracle.dll
+analysis/RankingDaemon.unpacked.exe
+analysis/disasm_annotated.txt
+analysis/disasm.txt
+analysis/disasm_o2.txt
+analysis/strings_with_rva.txt
+analysis/functions.json
+analysis/mem/
+analysis/decomp/
+analysis/dll/
+analysis/ghidra_proj/
+
+# Local database copies (schema/procs under analysis/db are tracked, the data is not)
+*.mdf
+*.ldf
+*.bak
+
+# Scratch
+*.pyc
+__pycache__/
+
+# XmlReader temp files
+cfg*.tmp
+
+# E2E build artifacts
+tests/e2e/*.exe
+tests/e2e/*.pdb
+tests/e2e/*.ilk
+tests/e2e/*.map
+tests/e2e/obj_*
+tests/e2e/dll/
+tests/e2e/out*.txt
+tests/e2e/err*.txt
+tests/e2e/e2e_last.txt
+RankingDaemon/vc140.pdb
+
+# Any build artifacts anywhere
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.map
+*.dmp
+*.tmp
